@@ -1,0 +1,210 @@
+{
+  "Qatlib.Concepts.BosonFock.PermAnalysis.fourier_to_laplace": {
+    "module": "Qatlib.Concepts.ManyBody.Particles.BosonFock.PermAnalysis.GaussianComparison",
+    "file": "Qatlib/Concepts/ManyBody/Particles/BosonFock/PermAnalysis/GaussianComparison.lean",
+    "statement": "theorem fourier_to_laplace : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E] [FiniteDimensional ℝ E]\n  [inst_3 : MeasurableSpace E] [BorelSpace E] (μX μY : MeasureTheory.Measure E) [MeasureTheory.IsProbabilityMeasure μX]\n  [MeasureTheory.IsProbabilityMeasure μY],\n  (∀ (t : E), (MeasureTheory.charFun μX t).re ≤ (MeasureTheory.charFun μY t).re) →\n    Qatlib.Concepts.BosonFock.PermAnalysis.matrixLaplaceLE μY μX",
+    "statement_sha256": "62270ed0bc861c0d316a882580c7f62eb4e1ab4ad2e86501e0eb7adae5b9c5fa",
+    "note": "A pointwise comparison of real characteristic functions yields the corresponding\nreversed-argument `matrixLaplaceLE` comparison for probability measures. See [Koehler and\nLeung, Lemma 3.4][KoehlerLeung2026].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.BosonFock.PermAnalysis.gaussianCF_geometricInterpolation": {
+    "module": "Qatlib.Concepts.ManyBody.Particles.BosonFock.PermAnalysis.GaussianComparison",
+    "file": "Qatlib/Concepts/ManyBody/Particles/BosonFock/PermAnalysis/GaussianComparison.lean",
+    "statement": "theorem gaussianCF_geometricInterpolation : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E] [inst_2 : FiniteDimensional ℝ E]\n  [inst_3 : MeasurableSpace E] [BorelSpace E] {F : Type u_3} [inst_5 : NormedAddCommGroup F] [inst_6 : NormedSpace ℝ F]\n  (T : E →L[ℝ] E) (L : F →L[ℝ] E) (a b : F) (θ : ℝ),\n  0 ≤ θ →\n    θ ≤ 1 →\n      ‖Qatlib.Concepts.BosonFock.PermAnalysis.gaussianBilinearCF T L (√θ • a) (√(1 - θ) • b)‖ =\n        (Qatlib.Concepts.BosonFock.PermAnalysis.gaussianBilinearCF T L a 0).re ^ θ *\n          (Qatlib.Concepts.BosonFock.PermAnalysis.gaussianBilinearCF T L 0 b).re ^ (1 - θ)",
+    "statement_sha256": "50305c27e0790285c58ee9fd0e88eaa46b5a244cd22bc6e64349b2cfcfb3fa28",
+    "note": "For `θ` in `[0, 1]`, the Gaussian characteristic-function norm at square-root-scaled\nparameters equals the weighted geometric mean of the two one-sided real values. See\n[KoehlerLeung2026].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.BosonFock.PermAnalysis.gaussianCF_oneSidedQuadraticScaling": {
+    "module": "Qatlib.Concepts.ManyBody.Particles.BosonFock.PermAnalysis.GaussianComparison",
+    "file": "Qatlib/Concepts/ManyBody/Particles/BosonFock/PermAnalysis/GaussianComparison.lean",
+    "statement": "theorem gaussianCF_oneSidedQuadraticScaling : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E] [inst_2 : FiniteDimensional ℝ E]\n  [inst_3 : MeasurableSpace E] [BorelSpace E] {F : Type u_3} [inst_5 : NormedAddCommGroup F] [inst_6 : NormedSpace ℝ F]\n  (T : E →L[ℝ] E) (L : F →L[ℝ] E) (a b : F),\n  0 < (Qatlib.Concepts.BosonFock.PermAnalysis.gaussianBilinearCF T L a 0).re ∧\n    0 < (Qatlib.Concepts.BosonFock.PermAnalysis.gaussianBilinearCF T L 0 b).re ∧\n      0 < (Qatlib.Concepts.BosonFock.PermAnalysis.gaussianBilinearCF T L 0 0).re ∧\n        ∀ (t : ℝ),\n          Qatlib.Concepts.BosonFock.PermAnalysis.gaussianBilinearCF T L (t • a) 0 =\n              Qatlib.Concepts.BosonFock.PermAnalysis.gaussianBilinearCF T L 0 0 *\n                (Qatlib.Concepts.BosonFock.PermAnalysis.gaussianBilinearCF T L a 0 /\n                    Qatlib.Concepts.BosonFock.PermAnalysis.gaussianBilinearCF T L 0 0) ^\n                  ↑(t ^ 2) ∧\n            ∀ (t : ℝ),\n              Qatlib.Concepts.BosonFock.PermAnalysis.gaussianBilinearCF T L 0 (t • b) =\n                Qatlib.Concepts.BosonFock.PermAnalysis.gaussianBilinearCF T L 0 0 *\n                  (Qatlib.Concepts.BosonFock.PermAnalysis.gaussianBilinearCF T L 0 b /\n                      Qatlib.Concepts.BosonFock.PermAnalysis.gaussianBilinearCF T L 0 0) ^\n                    ↑(t ^ 2)",
+    "statement_sha256": "a9cb648b8c821bcb7b72b0a74c07a89cfeda3cef88074e2f4e5642c98f397256",
+    "note": "The two one-sided Gaussian sections and their common origin have positive real parts, and\nscaling either section parameter by `t` raises its ratio to the origin value to the power\n`t²`. See [Koehler and Leung, Lemma 3.1][KoehlerLeung2026].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.BosonFock.PermAnalysis.gaussianCF_twoCoordinateCompression": {
+    "module": "Qatlib.Concepts.ManyBody.Particles.BosonFock.PermAnalysis.GaussianComparison",
+    "file": "Qatlib/Concepts/ManyBody/Particles/BosonFock/PermAnalysis/GaussianComparison.lean",
+    "statement": "theorem gaussianCF_twoCoordinateCompression : ∀ {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E] [inst_2 : FiniteDimensional ℝ E]\n  [inst_3 : MeasurableSpace E] [BorelSpace E] {Ω : Type u_2} [inst_5 : MeasurableSpace Ω] {F : Type u_3}\n  [inst_6 : NormedAddCommGroup F] [inst_7 : NormedSpace ℝ F] (ν : MeasureTheory.Measure Ω)\n  [MeasureTheory.IsProbabilityMeasure ν] (T : Ω → E →L[ℝ] E) (L : Ω → F →L[ℝ] E),\n  Measurable T →\n    Measurable L →\n      ∀ (a b : F) (θ : ℝ),\n        0 ≤ θ →\n          θ ≤ 1 →\n            ∫ (ω : Ω),\n                  ‖Qatlib.Concepts.BosonFock.PermAnalysis.gaussianBilinearCF (T ω) (L ω) (√θ • a) (√(1 - θ) • b)‖ ∂ν ≤\n                (∫ (ω : Ω), (Qatlib.Concepts.BosonFock.PermAnalysis.gaussianBilinearCF (T ω) (L ω) a 0).re ∂ν) ^ θ *\n                  (∫ (ω : Ω), (Qatlib.Concepts.BosonFock.PermAnalysis.gaussianBilinearCF (T ω) (L ω) 0 b).re ∂ν) ^\n                    (1 - θ) ∧\n              (∫ (ω : Ω), (Qatlib.Concepts.BosonFock.PermAnalysis.gaussianBilinearCF (T ω) (L ω) a 0).re ∂ν) ^ θ *\n                  (∫ (ω : Ω), (Qatlib.Concepts.BosonFock.PermAnalysis.gaussianBilinearCF (T ω) (L ω) 0 b).re ∂ν) ^\n                    (1 - θ) ≤\n                max (∫ (ω : Ω), (Qatlib.Concepts.BosonFock.PermAnalysis.gaussianBilinearCF (T ω) (L ω) a 0).re ∂ν)\n                  (∫ (ω : Ω), (Qatlib.Concepts.BosonFock.PermAnalysis.gaussianBilinearCF (T ω) (L ω) 0 b).re ∂ν)",
+    "statement_sha256": "8786eac76432f138cbe4b1005e409fa93ee7ff29264cf4907b98953d47e75493",
+    "note": "For measurable random operators and `θ` in `[0, 1]`, the averaged two-sided norm is bounded\nby the geometric mean of the averaged one-sided real values, which is at most their maximum.\nSee [Koehler and Leung, Corollary 3.3][KoehlerLeung2026].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.FermionAlgebra.CarJordanWigner.g1": {
+    "module": "Qatlib.Concepts.ManyBody.Particles.FermionAlgebra.CarJordanWigner.Fermion",
+    "file": "Qatlib/Concepts/ManyBody/Particles/FermionAlgebra/CarJordanWigner/Fermion.lean",
+    "statement": "theorem g1 : ∀ (n : ℕ),\n  (∀ (i j : Fin n),\n      (Qatlib.Concepts.FermionAlgebra.CarJordanWigner.annihilation i *\n              Qatlib.Concepts.FermionAlgebra.CarJordanWigner.creation j +\n            Qatlib.Concepts.FermionAlgebra.CarJordanWigner.creation j *\n              Qatlib.Concepts.FermionAlgebra.CarJordanWigner.annihilation i =\n          if i = j then 1 else 0) ∧\n        Qatlib.Concepts.FermionAlgebra.CarJordanWigner.annihilation i *\n                Qatlib.Concepts.FermionAlgebra.CarJordanWigner.annihilation j +\n              Qatlib.Concepts.FermionAlgebra.CarJordanWigner.annihilation j *\n                Qatlib.Concepts.FermionAlgebra.CarJordanWigner.annihilation i =\n            0 ∧\n          Qatlib.Concepts.FermionAlgebra.CarJordanWigner.creation i *\n                Qatlib.Concepts.FermionAlgebra.CarJordanWigner.creation j +\n              Qatlib.Concepts.FermionAlgebra.CarJordanWigner.creation j *\n                Qatlib.Concepts.FermionAlgebra.CarJordanWigner.creation i =\n            0) ∧\n    (∀ (i : Fin n),\n        Qatlib.Concepts.FermionAlgebra.CarJordanWigner.creation i =\n          (Qatlib.Concepts.FermionAlgebra.CarJordanWigner.annihilation i).conjTranspose) ∧\n      (∀ (i : Fin n),\n          Qatlib.Concepts.FermionAlgebra.CarJordanWigner.numberOp i =\n              Qatlib.Concepts.FermionAlgebra.CarJordanWigner.creation i *\n                Qatlib.Concepts.FermionAlgebra.CarJordanWigner.annihilation i ∧\n            ∀ (x : Qatlib.Foundations.PureStateMath.Reg n),\n              (Qatlib.Concepts.FermionAlgebra.CarJordanWigner.numberOp i).mulVec\n                    (Qatlib.Foundations.PureStateMath.Ket x) =\n                  (if x i = true then 1 else 0) • Qatlib.Foundations.PureStateMath.Ket x ∧\n                Qatlib.Concepts.FermionAlgebra.CarJordanWigner.numberOp i *\n                    Qatlib.Concepts.FermionAlgebra.CarJordanWigner.numberOp i =\n                  Qatlib.Concepts.FermionAlgebra.CarJordanWigner.numberOp i) ∧\n        (Qatlib.Concepts.FermionAlgebra.CarJordanWigner.parityOp *\n                Qatlib.Concepts.FermionAlgebra.CarJordanWigner.parityOp =\n              1 ∧\n            ∀ (i : Fin n),\n              Qatlib.Concepts.FermionAlgebra.CarJordanWigner.parityOp *\n                    Qatlib.Concepts.FermionAlgebra.CarJordanWigner.annihilation i =\n                  -(Qatlib.Concepts.FermionAlgebra.CarJordanWigner.annihilation i *\n                      Qatlib.Concepts.FermionAlgebra.CarJordanWigner.parityOp) ∧\n                ∀ (i : Fin n),\n                  Qatlib.Concepts.FermionAlgebra.CarJordanWigner.parityOp *\n                      Qatlib.Concepts.FermionAlgebra.CarJordanWigner.creation i =\n                    -(Qatlib.Concepts.FermionAlgebra.CarJordanWigner.creation i *\n                        Qatlib.Concepts.FermionAlgebra.CarJordanWigner.parityOp)) ∧\n          (∀ (i : Fin n),\n              Qatlib.Concepts.FermionAlgebra.CarJordanWigner.annihilation i =\n                  Qatlib.Concepts.FermionAlgebra.CarJordanWigner.jwPauliWord i ∧\n                Qatlib.Concepts.FermionAlgebra.CarJordanWigner.creation i =\n                  (Qatlib.Concepts.FermionAlgebra.CarJordanWigner.jwPauliWord i).conjTranspose) ∧\n            ∀ (i : Fin n),\n              (Qatlib.Concepts.FermionAlgebra.CarJordanWigner.annihilation i).mulVec\n                  (Qatlib.Foundations.PureStateMath.Ket (Qatlib.Foundations.PureStateMath.ZeroStr n)) =\n                0",
+    "statement_sha256": "a2100ebf207e4b2fee93db2069b1e4b7bcf06220973774f200deac998a1a6e7a",
+    "note": "The finite-mode operators satisfy the canonical anticommutation relations of [Bravyi and\nKitaev, Eq. (2)][BravyiKitaev2002]. They also satisfy the adjoint, number-operator, parity,\nJordan–Wigner, and vacuum identities stated here.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.MpsAdaptation.MpsTransfer.Fermion.occupationExpectation_eq_occupationFromCovariance": {
+    "module": "Qatlib.Concepts.ManyBody.Networks.MpsAdaptation.MpsTransfer.Fermion",
+    "file": "Qatlib/Concepts/ManyBody/Networks/MpsAdaptation/MpsTransfer/Fermion.lean",
+    "statement": "theorem occupationExpectation_eq_occupationFromCovariance : ∀ {n : ℕ} (M : Matrix (Qatlib.Foundations.PureStateMath.Reg n) (Qatlib.Foundations.PureStateMath.Reg n) ℂ) (k : Fin n),\n  (M.conjTranspose * M).trace.re = 1 →\n    Qatlib.Concepts.MpsAdaptation.MpsTransfer.occupationExpectation M k =\n      Qatlib.Concepts.MpsAdaptation.MpsTransfer.occupationFromCovariance\n        (Qatlib.Concepts.FermionAlgebra.CarJordanWigner.covarianceMatrix M) k",
+    "statement_sha256": "c6624004e009c9b03ef9a2da6e1f5358c37d3a79e2ede9e04ff31b2176ff220b",
+    "note": "For a matrix with real norm trace one, the occupation expectation is recovered from its\ncovariance matrix [Bravyi2005Fermionic].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.MpsAdaptation.MpsTransfer.FermionExt.covarianceMatrix_measurement_eq_update": {
+    "module": "Qatlib.Concepts.ManyBody.Networks.MpsAdaptation.MpsTransfer.FermionExt",
+    "file": "Qatlib/Concepts/ManyBody/Networks/MpsAdaptation/MpsTransfer/FermionExt.lean",
+    "statement": "theorem covarianceMatrix_measurement_eq_update : ∀ {n : ℕ} (M : Matrix (Qatlib.Foundations.PureStateMath.Reg n) (Qatlib.Foundations.PureStateMath.Reg n) ℂ) (k : Fin n)\n  (b : Bool),\n  (∀ (a c : Fin (2 * n)),\n      ¬Qatlib.Concepts.MpsAdaptation.MpsTransfer.FermionExt.isModeMajorana k a →\n        ¬Qatlib.Concepts.MpsAdaptation.MpsTransfer.FermionExt.isModeMajorana k c →\n          Qatlib.Concepts.FermionAlgebra.CarJordanWigner.covarianceMatrix\n              (Qatlib.Concepts.MpsAdaptation.MpsTransfer.FermionExt.measurementProjector k b * M) a c =\n            Qatlib.Concepts.MpsAdaptation.MpsTransfer.FermionExt.bornWeight M k b *\n              Qatlib.Concepts.FermionAlgebra.CarJordanWigner.covarianceMatrix M a c) →\n    Qatlib.Concepts.FermionAlgebra.CarJordanWigner.covarianceMatrix\n        (Qatlib.Concepts.MpsAdaptation.MpsTransfer.FermionExt.measurementProjector k b * M) =\n      Qatlib.Concepts.MpsAdaptation.MpsTransfer.FermionExt.bornWeight M k b •\n        Qatlib.Concepts.MpsAdaptation.MpsTransfer.FermionExt.measurementUpdate\n          (Qatlib.Concepts.FermionAlgebra.CarJordanWigner.covarianceMatrix M) k b",
+    "statement_sha256": "ebd30620d23cf804a3cef077e6112b97c249270d43b9c543244a159bb717c53d",
+    "note": "If every external covariance entry after projection equals its original value times the\noutcome weight, the full projected covariance equals that weight times `measurementUpdate`.\nThis gives a conditional single-mode update in the setting of [Bravyi2005Fermionic].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.MpsAdaptation.MpsTransfer.FermionMatchgateConjugation.covarianceMatrix_matchGateCircuit": {
+    "module": "Qatlib.Concepts.ManyBody.Networks.MpsAdaptation.MpsTransfer.FermionMatchgateConjugation",
+    "file": "Qatlib/Concepts/ManyBody/Networks/MpsAdaptation/MpsTransfer/FermionMatchgateConjugation.lean",
+    "statement": "theorem covarianceMatrix_matchGateCircuit : ∀ {n : ℕ} (gl : Qatlib.Concepts.MpsAdaptation.MpsTransfer.MatchGateCircuit n),\n  (∀ g ∈ gl, Qatlib.Concepts.MpsAdaptation.MpsTransfer.FermionMatchgateConjugation.matchGateWellFormed g) →\n    ∀ (M : Matrix (Qatlib.Foundations.PureStateMath.Reg n) (Qatlib.Foundations.PureStateMath.Reg n) ℂ),\n      Qatlib.Concepts.FermionAlgebra.CarJordanWigner.covarianceMatrix\n          (Qatlib.Concepts.MpsAdaptation.MpsTransfer.matchGateCircuitOp gl * M) =\n        Qatlib.Concepts.MpsAdaptation.MpsTransfer.FermionExt.covarianceRun gl\n          (Qatlib.Concepts.FermionAlgebra.CarJordanWigner.covarianceMatrix M)",
+    "statement_sha256": "390ef5e3619d87b5405dd89028ee278babbaa4060f4c98ac0cddadba653a5e38",
+    "note": "A circuit of well-formed matchgates transforms the covariance matrix according to the\ncomplete updates of `covarianceRun`, as in the fermionic linear-optics evolution of\n[Bravyi2005Fermionic].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.MpsAdaptation.MpsTransfer.FermionMatchgateConjugation.covarianceMatrix_measurement_gaussianInput": {
+    "module": "Qatlib.Concepts.ManyBody.Networks.MpsAdaptation.MpsTransfer.FermionMatchgateConjugation",
+    "file": "Qatlib/Concepts/ManyBody/Networks/MpsAdaptation/MpsTransfer/FermionMatchgateConjugation.lean",
+    "statement": "theorem covarianceMatrix_measurement_gaussianInput : ∀ {n : ℕ} (k : Fin n) (b : Bool) (gl : Qatlib.Concepts.MpsAdaptation.MpsTransfer.MatchGateCircuit n)\n  (x : Qatlib.Foundations.PureStateMath.Reg n),\n  (∀ g ∈ gl, Qatlib.Concepts.MpsAdaptation.MpsTransfer.FermionMatchgateConjugation.matchGateWellFormed g) →\n    (∀ g ∈ gl, Qatlib.Concepts.MpsAdaptation.MpsTransfer.FermionMatchgateConjugation.avoidsMode k g) →\n      Qatlib.Concepts.FermionAlgebra.CarJordanWigner.covarianceMatrix\n          (Qatlib.Concepts.MpsAdaptation.MpsTransfer.FermionExt.measurementProjector k b *\n            Qatlib.Concepts.MpsAdaptation.MpsTransfer.FermionMatchgateConjugation.gaussianInput gl x) =\n        Qatlib.Concepts.MpsAdaptation.MpsTransfer.FermionExt.bornWeight\n            (Qatlib.Concepts.MpsAdaptation.MpsTransfer.FermionMatchgateConjugation.gaussianInput gl x) k b •\n          Qatlib.Concepts.MpsAdaptation.MpsTransfer.FermionExt.measurementUpdate\n            (Qatlib.Concepts.FermionAlgebra.CarJordanWigner.covarianceMatrix\n              (Qatlib.Concepts.MpsAdaptation.MpsTransfer.FermionMatchgateConjugation.gaussianInput gl x))\n            k b",
+    "statement_sha256": "cc23985025afead8dfedffbfa0ea97c23087d6c38a000526d16a2aec1ef74feb",
+    "note": "For a well-formed preparation circuit avoiding `k`, the covariance after projection at `k`\nequals its outcome weight times `measurementUpdate`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QcaDynamics.PathCoeffs.even_binomial_sum_gauss": {
+    "module": "Qatlib.Concepts.ManyBody.Lattices.QcaDynamics.PathCoeffs",
+    "file": "Qatlib/Concepts/ManyBody/Lattices/QcaDynamics/PathCoeffs.lean",
+    "statement": "theorem even_binomial_sum_gauss : ∀ (u v : ℕ),\n  1 ≤ u →\n    1 ≤ v →\n      ∀ (z : ℂ),\n        ∑ j ∈ Finset.range (min u v), ↑(u.choose (j + 1)) * ↑((v - 1).choose j) * z ^ (j + 1) =\n          ↑u * z * ₂F₁ (-↑(u - 1)) (-↑(v - 1)) 2 z",
+    "statement_sha256": "d1fdd679f544a2964461c980902e996e4fa71681ddfdd781ee93781050e14e93",
+    "note": "For positive `u` and `v`, rewrites the shifted binomial sum as `u * z` times the Gauss\nhypergeometric function with upper parameters `1 - u`, `1 - v` and lower parameter two.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QcaDynamics.PathCoeffs.gauss_negative_nat_finite_sum": {
+    "module": "Qatlib.Concepts.ManyBody.Lattices.QcaDynamics.PathCoeffs",
+    "file": "Qatlib/Concepts/ManyBody/Lattices/QcaDynamics/PathCoeffs.lean",
+    "statement": "theorem gauss_negative_nat_finite_sum : ∀ (n m : ℕ) (z : ℂ), ₂F₁ (-↑n) (-↑m) 1 z = ∑ j ∈ Finset.range (min n m + 1), ↑(n.choose j) * ↑(m.choose j) * z ^ j",
+    "statement_sha256": "ceabc75cb01e5becdd7ae6824a464f93cb55cf9916e1621d57e99c314c439bc4",
+    "note": "The Gauss hypergeometric function with upper parameters `-n`, `-m` and lower parameter one\nis its finite binomial expansion through degree `min n m`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QcaDynamics.PeriodicNoGo.finiteKernel_model_iff": {
+    "module": "Qatlib.Concepts.ManyBody.Lattices.QcaDynamics.PeriodicNoGo.FiniteKernel",
+    "file": "Qatlib/Concepts/ManyBody/Lattices/QcaDynamics/PeriodicNoGo/FiniteKernel.lean",
+    "statement": "theorem finiteKernel_model_iff : ∀ {V : Type u_1} [inst : AddCommGroup V] [inst_1 : Fintype V] [inst_2 : DecidableEq V]\n  (A : Qatlib.Concepts.QcaDynamics.ScalarNoGo.Weights V),\n  Qatlib.Concepts.QcaDynamics.PeriodicNoGo.finiteKernel A.weight ∈ 𝐔[V] ↔\n    Qatlib.Concepts.QcaDynamics.ScalarNoGo.Unitary A",
+    "statement_sha256": "00f984f4c35996745dd27df20a2101e77682de80338f6466a43dd72b937e4761",
+    "note": "The matrix `finiteKernel A.weight` is unitary exactly when the finite-neighborhood weight\nmodel satisfies `Unitary A`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QcaDynamics.PeriodicNoGo.quotient_noGo": {
+    "module": "Qatlib.Concepts.ManyBody.Lattices.QcaDynamics.PeriodicNoGo.KernelTransport",
+    "file": "Qatlib/Concepts/ManyBody/Lattices/QcaDynamics/PeriodicNoGo/KernelTransport.lean",
+    "statement": "theorem quotient_noGo : ∀ {V : Type u_1} {W : Type u_2} [inst : AddCommGroup V] [inst_1 : LinearOrder V] [IsOrderedAddMonoid V]\n  [inst_3 : AddCommGroup W] [inst_4 : DecidableEq V] [inst_5 : DecidableEq W] (q : V →+ W)\n  (A : Qatlib.Concepts.QcaDynamics.ScalarNoGo.Weights V),\n  Qatlib.Concepts.QcaDynamics.PeriodicNoGo.KernelNonalias q A.neighborhood →\n    Qatlib.Concepts.QcaDynamics.ScalarNoGo.Unitary (Qatlib.Concepts.QcaDynamics.PeriodicNoGo.quotientWeights q A) →\n      ∃ e₀ c,\n        A.weight e₀ = c ∧\n          ‖c‖ = 1 ∧\n            ∀ (φ : W → ℂ) (x : W),\n              Qatlib.Concepts.QcaDynamics.ScalarNoGo.step (Qatlib.Concepts.QcaDynamics.PeriodicNoGo.quotientWeights q A)\n                  φ x =\n                c * φ (x + q e₀)",
+    "statement_sha256": "d332f3e2831bd421847920eff90699afda17ba3cfc38bcbcfbdb6000584e0861",
+    "note": "For a linearly ordered covering group, nonaliasing and quotient unitarity force the quotient\nupdate to be a single translation multiplied by a scalar of norm one; see [Meyer1996].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QcaDynamics.ScalarNoGo.noGo_finDimension": {
+    "module": "Qatlib.Concepts.ManyBody.Lattices.QcaDynamics.ScalarNoGo.OrderedKernel",
+    "file": "Qatlib/Concepts/ManyBody/Lattices/QcaDynamics/ScalarNoGo/OrderedKernel.lean",
+    "statement": "theorem noGo_finDimension : ∀ (d : ℕ) (A : Qatlib.Concepts.QcaDynamics.ScalarNoGo.Weights (Lex (Fin d → ℤ))),\n  Qatlib.Concepts.QcaDynamics.ScalarNoGo.Unitary A →\n    ∃ e₀ c,\n      A.weight e₀ = c ∧\n        ‖c‖ = 1 ∧\n          (∀ (e : Lex (Fin d → ℤ)), A.weight e ≠ 0 → e = e₀) ∧\n            Qatlib.Concepts.QcaDynamics.ScalarNoGo.evolveByTranslation A e₀ c",
+    "statement_sha256": "8912bb5d8c6e3803cbd66a7278a62f646c44bbfc4349c84c1f97a98de9db4ac6",
+    "note": "The scalar translation conclusion holds on every finite-dimensional integer lattice equipped\nwith the lexicographic order.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Concepts.QcaDynamics.ScalarNoGo.noGo_lemma": {
+    "module": "Qatlib.Concepts.ManyBody.Lattices.QcaDynamics.ScalarNoGo.FiniteSupport",
+    "file": "Qatlib/Concepts/ManyBody/Lattices/QcaDynamics/ScalarNoGo/FiniteSupport.lean",
+    "statement": "theorem noGo_lemma : ∀ (w : ℤ →₀ ℂ), Qatlib.Concepts.QcaDynamics.ScalarNoGo.IsBandedUnitary w → ∃ k c, ‖c‖ = 1 ∧ w = c • Finsupp.single k 1",
+    "statement_sha256": "4b343d64be626824f559837a2b14996b4e9a0afd70e4bfa794dd850951269ca4",
+    "note": "Finitely supported integer weights satisfying `IsBandedUnitary` equal a singleton weight\nmultiplied by a complex scalar of norm one; see [Meyer1996].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.QWalkDiff01.MainResults.exp_mul_conj_exp": {
+    "module": "Qatlib.Papers.QWalkDiff01.MainResults.TimeAverage",
+    "file": "Qatlib/Papers/QWalkDiff01/MainResults/TimeAverage.lean",
+    "statement": "theorem exp_mul_conj_exp : ∀ (a b t : ℝ),\n  Complex.exp (-↑(a * t) * Complex.I) * (starRingEnd ℂ) (Complex.exp (-↑(b * t) * Complex.I)) =\n    Complex.exp (↑((b - a) * t) * Complex.I)",
+    "statement_sha256": "c959a9e449ce6a9e378e7cf389d5dc69e7c616aa7c1cc5e5cf2ba7c8cabcaca7",
+    "note": "The product of one spectral phase and the conjugate of another is the exponential of their\nenergy difference.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.QWalkDiff01.MainResults.exp_mul_conj_exp_re": {
+    "module": "Qatlib.Papers.QWalkDiff01.MainResults.TimeAverage",
+    "file": "Qatlib/Papers/QWalkDiff01/MainResults/TimeAverage.lean",
+    "statement": "theorem exp_mul_conj_exp_re : ∀ (a b t : ℝ),\n  (Complex.exp (-↑(a * t) * Complex.I) * (starRingEnd ℂ) (Complex.exp (-↑(b * t) * Complex.I))).re =\n    Real.cos ((a - b) * t)",
+    "statement_sha256": "119a13b3f3d95b856cbc4fd420e50a44e2d64d7dce672025f0eadd88a75be358",
+    "note": "The real part of a spectral phase times a conjugate spectral phase is the cosine of the\nenergy difference times time.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.QWalkDiff01.MainResults.intervalIntegral_cos_mul": {
+    "module": "Qatlib.Papers.QWalkDiff01.MainResults.TimeAverage",
+    "file": "Qatlib/Papers/QWalkDiff01/MainResults/TimeAverage.lean",
+    "statement": "theorem intervalIntegral_cos_mul : ∀ (ω T : ℝ), ω ≠ 0 → ∫ (t : ℝ) in 0..T, Real.cos (ω * t) = Real.sin (ω * T) / ω",
+    "statement_sha256": "d25667672d97fbcc6d449c04f8ad171acaf018ec0b52377cf9276943a3ff27cf",
+    "note": "For nonzero frequency `ω`, the integral of `cos (ω * t)` from zero to `T` is `sin (ω * T) /\nω`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.QWalkDiff01.MainResults.limitingDistribution_of_parity": {
+    "module": "Qatlib.Papers.QWalkDiff01.MainResults.LimitingDistribution",
+    "file": "Qatlib/Papers/QWalkDiff01/MainResults/LimitingDistribution.lean",
+    "statement": "theorem limitingDistribution_of_parity : ∀ {ι : Type u_1} [inst : Fintype ι] {E : Type u_2} [inst_1 : NormedAddCommGroup E] [inst_2 : InnerProductSpace ℝ E]\n  (basis : OrthonormalBasis ι ℝ E) (a c : E),\n  (∀ (r : ι), |inner ℝ (basis r) a| = |inner ℝ (basis r) c|) →\n    Qatlib.Papers.QWalkDiff01.MainResults.limitingDistribution basis a c = ∑ r, inner ℝ (basis r) a ^ 4",
+    "statement_sha256": "c55c2d722b0dc74c20e6740413b0d0bc364a19fd27f08fa85ed7da1eb7bc2409",
+    "note": "If `a` and `c` have equal absolute coordinates in the chosen basis, their spectral overlap\nsum equals the sum of the fourth powers of the coordinates of `a`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.QWalkDiff01.MainResults.limitingDistribution_rightRoot_lower_bound": {
+    "module": "Qatlib.Papers.QWalkDiff01.MainResults.LimitingDistribution",
+    "file": "Qatlib/Papers/QWalkDiff01/MainResults/LimitingDistribution.lean",
+    "statement": "theorem limitingDistribution_rightRoot_lower_bound : ∀ (n : ℕ) {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E]\n  (basis : OrthonormalBasis (Fin (2 * n + 1)) ℝ E) (a c : E),\n  ‖a‖ = 1 →\n    (∀ (r : Fin (2 * n + 1)), |inner ℝ (basis r) a| = |inner ℝ (basis r) c|) →\n      1 / ↑(2 * n + 1) ≤ Qatlib.Papers.QWalkDiff01.MainResults.limitingDistribution basis a c",
+    "statement_sha256": "a514796916a70ce82d795ad8b500fb4c5a044ee56f0f8db15e7092e70747a31f",
+    "note": "If `a` is a unit vector and `a` and `c` have equal absolute coordinates in a basis with `2 *\nn + 1` elements, then `limitingDistribution basis a c` is at least `1 / (2 * n + 1)`. See\n[ChildsFarhiGutmann2002].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.QWalkDiff01.MainResults.normSq_spectralAmplitude": {
+    "module": "Qatlib.Papers.QWalkDiff01.MainResults.TimeAverage",
+    "file": "Qatlib/Papers/QWalkDiff01/MainResults/TimeAverage.lean",
+    "statement": "theorem normSq_spectralAmplitude : ∀ {ι : Type u_1} [inst : Fintype ι] (A E : ι → ℝ) (t : ℝ),\n  ‖Qatlib.Papers.QWalkDiff01.MainResults.spectralAmplitude A E t‖ ^ 2 =\n    Qatlib.Papers.QWalkDiff01.MainResults.eigenTransitionProb A E t",
+    "statement_sha256": "831fbd868807ab62fb39e3de82ebf1feecb71fa96cded07f90545400921563cf",
+    "note": "The squared norm of `spectralAmplitude` equals `eigenTransitionProb`.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.QWalkDiff01.MainResults.sum_fourth_pow_inner_lower_bound": {
+    "module": "Qatlib.Papers.QWalkDiff01.MainResults.LimitingDistribution",
+    "file": "Qatlib/Papers/QWalkDiff01/MainResults/LimitingDistribution.lean",
+    "statement": "theorem sum_fourth_pow_inner_lower_bound : ∀ (n : ℕ) {E : Type u_1} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E]\n  (basis : OrthonormalBasis (Fin (2 * n + 1)) ℝ E) (a : E), ‖a‖ = 1 → 1 / ↑(2 * n + 1) ≤ ∑ r, inner ℝ (basis r) a ^ 4",
+    "statement_sha256": "36c759a602f046d39ec8ce65b35539b768cd4a911849c545328cabf0fe5ea4ed",
+    "note": "For a unit vector and an orthonormal basis with `2 * n + 1` elements, the sum of the fourth\npowers of its real coordinates is at least `1 / (2 * n + 1)`. See [ChildsFarhiGutmann2002].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.QWalkDiff01.MainResults.tendsto_avg_cos": {
+    "module": "Qatlib.Papers.QWalkDiff01.MainResults.TimeAverage",
+    "file": "Qatlib/Papers/QWalkDiff01/MainResults/TimeAverage.lean",
+    "statement": "theorem tendsto_avg_cos : ∀ (ω : ℝ),\n  Filter.Tendsto (fun T => 1 / T * ∫ (t : ℝ) in 0..T, Real.cos (ω * t)) Filter.atTop (nhds (if ω = 0 then 1 else 0))",
+    "statement_sha256": "c3693fcd8addd9660f67d7dbcf3fa5dd4ebec2e7020c45550c906b52bde4203d",
+    "note": "The time average of `cos (ω * t)` tends to one for zero frequency and zero otherwise.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.QWalkDiff01.MainResults.tendsto_timeAverage_eigenTransitionProb": {
+    "module": "Qatlib.Papers.QWalkDiff01.MainResults.TimeAverage",
+    "file": "Qatlib/Papers/QWalkDiff01/MainResults/TimeAverage.lean",
+    "statement": "theorem tendsto_timeAverage_eigenTransitionProb : ∀ {ι : Type u_1} [inst : Fintype ι] (A E : ι → ℝ),\n  (∀ (r s : ι), E r = E s → r = s) →\n    Filter.Tendsto (fun T => 1 / T * ∫ (t : ℝ) in 0..T, Qatlib.Papers.QWalkDiff01.MainResults.eigenTransitionProb A E t)\n      Filter.atTop (nhds (∑ r, A r ^ 2))",
+    "statement_sha256": "b48c21e036213f3d5c375bc7dc2aea7a3fea65e262ea2b7c465966019a5607ee",
+    "note": "With pairwise distinct energies, the time average of the spectral transition probability\ntends to the sum of squared coefficients.",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.QWalkDiff01.MainResults.timeAverage_limitingDistribution": {
+    "module": "Qatlib.Papers.QWalkDiff01.MainResults.TimeAverage",
+    "file": "Qatlib/Papers/QWalkDiff01/MainResults/TimeAverage.lean",
+    "statement": "theorem timeAverage_limitingDistribution : ∀ (n : ℕ) {E : Type u_2} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E]\n  (basis : OrthonormalBasis (Fin (2 * n + 1)) ℝ E) (a c : E) (energies : Fin (2 * n + 1) → ℝ),\n  (∀ (r s : Fin (2 * n + 1)), energies r = energies s → r = s) →\n    Filter.Tendsto\n      (fun T =>\n        1 / T *\n          ∫ (t : ℝ) in 0..T,\n            Qatlib.Papers.QWalkDiff01.MainResults.eigenTransitionProb\n              (fun r => inner ℝ (basis r) a * inner ℝ (basis r) c) energies t)\n      Filter.atTop (nhds (Qatlib.Papers.QWalkDiff01.MainResults.limitingDistribution basis a c))",
+    "statement_sha256": "c533ab14e286c98ca6cb2e11e8a01ae503f52da279f5ceecc055245f78c751ae",
+    "note": "For pairwise distinct energies, the time-averaged transition probability between `a` and `c`\nconverges to their spectral limiting distribution, as in [ChildsFarhiGutmann2002].",
+    "note_source": "docstring"
+  },
+  "Qatlib.Papers.QWalkDiff01.MainResults.timeAverage_rightRoot_lower_bound": {
+    "module": "Qatlib.Papers.QWalkDiff01.MainResults.TimeAverage",
+    "file": "Qatlib/Papers/QWalkDiff01/MainResults/TimeAverage.lean",
+    "statement": "theorem timeAverage_rightRoot_lower_bound : ∀ (n : ℕ) {E : Type u_2} [inst : NormedAddCommGroup E] [inst_1 : InnerProductSpace ℝ E]\n  (basis : OrthonormalBasis (Fin (2 * n + 1)) ℝ E) (a c : E),\n  ‖a‖ = 1 →\n    (∀ (r : Fin (2 * n + 1)), |inner ℝ (basis r) a| = |inner ℝ (basis r) c|) →\n      ∀ (energies : Fin (2 * n + 1) → ℝ),\n        (∀ (r s : Fin (2 * n + 1)), energies r = energies s → r = s) →\n          Filter.Tendsto\n              (fun T =>\n                1 / T *\n                  ∫ (t : ℝ) in 0..T,\n                    Qatlib.Papers.QWalkDiff01.MainResults.eigenTransitionProb\n                      (fun r => inner ℝ (basis r) a * inner ℝ (basis r) c) energies t)\n              Filter.atTop (nhds (Qatlib.Papers.QWalkDiff01.MainResults.limitingDistribution basis a c)) ∧\n            1 / ↑(2 * n + 1) ≤ Qatlib.Papers.QWalkDiff01.MainResults.limitingDistribution basis a c",
+    "statement_sha256": "87311396b9bd5b0a4b5f611e6fbc5c5e49d049c94700d9ebf378ef7b7ccf3577",
+    "note": "For distinct energies and a unit source with equal-magnitude endpoint overlaps, the time\naverage converges to `limitingDistribution`, which is at least `1 / (2 * n + 1)`.",
+    "note_source": "docstring"
+  }
+}

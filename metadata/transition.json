@@ -1,0 +1,8 @@
+{
+  "base_metadata_commit": "52f89463c6807c1e1444f74eae46597bb295e7b1",
+  "candidate_library_commit": "6017472c5acd4379e72ac416e89c9c75551351c7",
+  "retained_papers": {
+    "CycleMix07": "e487c75f46567dc209807836b9c25c8476a89b8bfec00f5bee79cfce126acc59"
+  },
+  "transfer_sha256": "f6e0606cb6fafdf9163b927353dff59b7a5a32aabbc925d199335bbb90b659a6"
+}

@@ -1,4 +1,68 @@
 {
+  "CellularAuto96": {
+    "arxiv_id": "quant-ph/9604011",
+    "authors": [
+      "David A. Meyer"
+    ],
+    "cited_by": [
+      "ContDiscWalk08"
+    ],
+    "claims": 2,
+    "file": "metadata/papers/CellularAuto96.json",
+    "modules": [
+      "QatlibQuantumComputationalModels.Papers.CellularAuto96.MainResults.ActualEvolution",
+      "QatlibQuantumComputationalModels.Papers.CellularAuto96.MainResults.CorrectedScope",
+      "QatlibQuantumComputationalModels.Papers.CellularAuto96.MainResults.Counterexample",
+      "QatlibQuantumComputationalModels.Papers.CellularAuto96.MainResults.ShortAxisGram"
+    ],
+    "supplemental_results": 4,
+    "theorems": 23,
+    "title": "On the absence of homogeneous scalar unitary cellular automata",
+    "year": "1996"
+  },
+  "ContDiscWalk08": {
+    "arxiv_id": "0810.0312",
+    "authors": [
+      "Andrew M. Childs"
+    ],
+    "cited_by": [
+      "UniversalWalk12"
+    ],
+    "claims": 17,
+    "doi": "10.1007/s00220-009-0930-1",
+    "file": "metadata/papers/ContDiscWalk08.json",
+    "modules": [
+      "QatlibQuantumComputationalModels.Papers.ContDiscWalk08.CompressedSim.ArcsinCubic",
+      "QatlibQuantumComputationalModels.Papers.ContDiscWalk08.CompressedSim.CompressedSymbol",
+      "QatlibQuantumComputationalModels.Papers.ContDiscWalk08.CompressedSim.NegativeDiagonalGram",
+      "QatlibQuantumComputationalModels.Papers.ContDiscWalk08.CompressedSim.OperatorNormBridge",
+      "QatlibQuantumComputationalModels.Papers.ContDiscWalk08.CompressedSim.StepSelection",
+      "QatlibQuantumComputationalModels.Papers.ContDiscWalk08.EdBridge",
+      "QatlibQuantumComputationalModels.Papers.ContDiscWalk08.MainResults.SimulationComplexity.Theorem2NormBound",
+      "QatlibQuantumComputationalModels.Papers.ContDiscWalk08.MainResults.SimulationComplexity.Theorem3SparseSimulation",
+      "QatlibQuantumComputationalModels.Papers.ContDiscWalk08.MainResults.SimulationComplexity.Theorem4TreeSimulation",
+      "QatlibQuantumComputationalModels.Papers.ContDiscWalk08.MainResults.SimulationComplexity.Theorem5Fidelity",
+      "QatlibQuantumComputationalModels.Papers.ContDiscWalk08.MainResults.SimulationComplexity.Theorem6QueryComplexity",
+      "QatlibQuantumComputationalModels.Papers.ContDiscWalk08.MainResults.WalkSpectrum.Theorem1Eigenpairs",
+      "QatlibQuantumComputationalModels.Papers.ContDiscWalk08.MainResults.WalkSpectrum.WalkDefs",
+      "QatlibQuantumComputationalModels.Papers.ContDiscWalk08.MarkovLimit",
+      "QatlibQuantumComputationalModels.Papers.ContDiscWalk08.PaleySearch",
+      "QatlibQuantumComputationalModels.Papers.ContDiscWalk08.QueryConvert",
+      "QatlibQuantumComputationalModels.Papers.ContDiscWalk08.SchemeAlgebra.BoseMesnerConverse",
+      "QatlibQuantumComputationalModels.Papers.ContDiscWalk08.SchemeAlgebra.BoseMesnerUnitary",
+      "QatlibQuantumComputationalModels.Papers.ContDiscWalk08.SchemeAlgebra.SchemeGroup",
+      "QatlibQuantumComputationalModels.Papers.ContDiscWalk08.SineReadout.FidelityCore",
+      "QatlibQuantumComputationalModels.Papers.ContDiscWalk08.SineReadout.SineWindow",
+      "QatlibQuantumComputationalModels.Papers.ContDiscWalk08.SwapEmbedding.GramStates",
+      "QatlibQuantumComputationalModels.Papers.ContDiscWalk08.SwapEmbedding.LazyGram",
+      "QatlibQuantumComputationalModels.Papers.ContDiscWalk08.TreeSimulation.StarForest",
+      "QatlibQuantumComputationalModels.Papers.ContDiscWalk08.TreeSimulation.StarSpectrum"
+    ],
+    "supplemental_results": 15,
+    "theorems": 221,
+    "title": "On the relationship between continuous- and discrete-time quantum walk",
+    "year": "2008"
+  },
   "CycleMix07": {
     "arxiv_id": "0708.2096",
     "authors": [
@@ -20,5 +84,432 @@
     "theorems": 7,
     "title": "Non-uniform mixing of quantum walk on cycles",
     "year": "2007"
+  },
+  "FermLinOpt04": {
+    "arxiv_id": "quant-ph/0404180",
+    "authors": [
+      "Sergey Bravyi"
+    ],
+    "cited_by": [],
+    "claims": 18,
+    "file": "metadata/papers/FermLinOpt04.json",
+    "modules": [
+      "QatlibQuantumComputationalModels.Papers.FermLinOpt04.MainResults.Claims.ClassicalSim",
+      "QatlibQuantumComputationalModels.Papers.FermLinOpt04.MainResults.Claims.GaussianMapCore",
+      "QatlibQuantumComputationalModels.Papers.FermLinOpt04.MainResults.Claims.MapProperties",
+      "QatlibQuantumComputationalModels.Papers.FermLinOpt04.MainResults.Claims.States",
+      "QatlibQuantumComputationalModels.Papers.FermLinOpt04.MainResults.Claims.Theorem1",
+      "QatlibQuantumComputationalModels.Papers.FermLinOpt04.MainResults.Claims.Wick",
+      "QatlibQuantumComputationalModels.Papers.FermLinOpt04.MainResults.Model.Basic",
+      "QatlibQuantumComputationalModels.Papers.FermLinOpt04.MainResults.Model.Closure",
+      "QatlibQuantumComputationalModels.Papers.FermLinOpt04.MainResults.Model.GaussianMap",
+      "QatlibQuantumComputationalModels.Papers.FermLinOpt04.MainResults.Model.Monomial"
+    ],
+    "supplemental_results": 11,
+    "theorems": 74,
+    "title": "Lagrangian representation for fermionic linear optics",
+    "year": "2004"
+  },
+  "FermionicComp00": {
+    "arxiv_id": "quant-ph/0003137",
+    "authors": [
+      "Sergey B. Bravyi",
+      "Alexei Yu. Kitaev"
+    ],
+    "cited_by": [],
+    "claims": 13,
+    "doi": "10.1006/aphy.2002.6254",
+    "file": "metadata/papers/FermionicComp00.json",
+    "modules": [
+      "QatlibQuantumComputationalModels.Papers.FermionicComp00.MainResults.CarRelations",
+      "QatlibQuantumComputationalModels.Papers.FermionicComp00.MainResults.FermionicGates",
+      "QatlibQuantumComputationalModels.Papers.FermionicComp00.MainResults.GeometricLocality",
+      "QatlibQuantumComputationalModels.Papers.FermionicComp00.MainResults.LogEncoding",
+      "QatlibQuantumComputationalModels.Papers.FermionicComp00.MainResults.MajoranaGates",
+      "QatlibQuantumComputationalModels.Papers.FermionicComp00.MainResults.MajoranaSO",
+      "QatlibQuantumComputationalModels.Papers.FermionicComp00.MainResults.MajoranaShor",
+      "QatlibQuantumComputationalModels.Papers.FermionicComp00.MainResults.MeasurementGate",
+      "QatlibQuantumComputationalModels.Papers.FermionicComp00.MainResults.PairEncoding",
+      "QatlibQuantumComputationalModels.Papers.FermionicComp00.MainResults.ParityGates",
+      "QatlibQuantumComputationalModels.Papers.FermionicComp00.MainResults.SwapDefect.Basic",
+      "QatlibQuantumComputationalModels.Papers.FermionicComp00.MainResults.SwapDefect.DChain",
+      "QatlibQuantumComputationalModels.Papers.FermionicComp00.MainResults.SwapDefect.TwoLfm",
+      "QatlibQuantumComputationalModels.Papers.FermionicComp00.MainResults.SwapNetwork"
+    ],
+    "supplemental_results": 7,
+    "theorems": 104,
+    "title": "Fermionic quantum computation",
+    "year": "2000"
+  },
+  "GinibrePerm26": {
+    "arxiv_id": "2607.20329",
+    "authors": [
+      "Frederic Koehler",
+      "Pui Kuen Leung"
+    ],
+    "cited_by": [],
+    "claims": 20,
+    "file": "metadata/papers/GinibrePerm26.json",
+    "modules": [
+      "QatlibQuantumComputationalModels.Papers.GinibrePerm26.MainResults.LinearOpticsComplexityModels",
+      "QatlibQuantumComputationalModels.Papers.GinibrePerm26.MainResults.LinearOpticsComplexityModelsDefs",
+      "QatlibQuantumComputationalModels.Papers.GinibrePerm26.MainResults.PermanentAsymptoticsPending",
+      "QatlibQuantumComputationalModels.Papers.GinibrePerm26.MainResults.QuaternionicRowSymmetry"
+    ],
+    "supplemental_results": 15,
+    "theorems": 55,
+    "title": "Anticoncentration of the Permanent in Ginibre Ensembles",
+    "year": "2026"
+  },
+  "HypercubeWalk01": {
+    "arxiv_id": "quant-ph/0104137",
+    "authors": [
+      "Cristopher Moore",
+      "Alexander Russell"
+    ],
+    "cited_by": [
+      "ContDiscWalk08"
+    ],
+    "claims": 3,
+    "file": "metadata/papers/HypercubeWalk01.json",
+    "modules": [
+      "QatlibQuantumComputationalModels.Papers.HypercubeWalk01.MainResults.AverageMixing",
+      "QatlibQuantumComputationalModels.Papers.HypercubeWalk01.MainResults.ContinuousWalk",
+      "QatlibQuantumComputationalModels.Papers.HypercubeWalk01.MainResults.CubeFourier",
+      "QatlibQuantumComputationalModels.Papers.HypercubeWalk01.MainResults.CubePlancherel",
+      "QatlibQuantumComputationalModels.Papers.HypercubeWalk01.MainResults.DiscreteMixing",
+      "QatlibQuantumComputationalModels.Papers.HypercubeWalk01.MainResults.DiscreteWalk",
+      "QatlibQuantumComputationalModels.Papers.HypercubeWalk01.MainResults.ParityBound"
+    ],
+    "supplemental_results": 44,
+    "theorems": 72,
+    "title": "Quantum Walks on the Hypercube",
+    "year": "2001"
+  },
+  "QCellAutomata96": {
+    "arxiv_id": "quant-ph/9604003",
+    "authors": [
+      "David A. Meyer"
+    ],
+    "cited_by": [
+      "CellularAuto96",
+      "ContDiscWalk08",
+      "QWalkLine00",
+      "UnitaryDigraph"
+    ],
+    "claims": 9,
+    "doi": "10.1007/BF02199356",
+    "file": "metadata/papers/QCellAutomata96.json",
+    "modules": [
+      "QatlibQuantumComputationalModels.Papers.QCellAutomata96.MainResults.ConfluentSeries",
+      "QatlibQuantumComputationalModels.Papers.QCellAutomata96.MainResults.ContinuumLimit",
+      "QatlibQuantumComputationalModels.Papers.QCellAutomata96.MainResults.Eq24Classification",
+      "QatlibQuantumComputationalModels.Papers.QCellAutomata96.MainResults.Eq24Derivation",
+      "QatlibQuantumComputationalModels.Papers.QCellAutomata96.MainResults.FockSector",
+      "QatlibQuantumComputationalModels.Papers.QCellAutomata96.MainResults.KernelRecurrence",
+      "QatlibQuantumComputationalModels.Papers.QCellAutomata96.MainResults.NoGoOperator",
+      "QatlibQuantumComputationalModels.Papers.QCellAutomata96.MainResults.PairNormalForm",
+      "QatlibQuantumComputationalModels.Papers.QCellAutomata96.MainResults.ParityR1Classification",
+      "QatlibQuantumComputationalModels.Papers.QCellAutomata96.MainResults.ParityReduction",
+      "QatlibQuantumComputationalModels.Papers.QCellAutomata96.MainResults.PathCounting",
+      "QatlibQuantumComputationalModels.Papers.QCellAutomata96.MainResults.PropagatorPathSum",
+      "QatlibQuantumComputationalModels.Papers.QCellAutomata96.MainResults.QLGAScatter",
+      "QatlibQuantumComputationalModels.Papers.QCellAutomata96.MainResults.R1TwoStepClassification"
+    ],
+    "supplemental_results": 22,
+    "theorems": 138,
+    "title": "From quantum cellular automata to quantum lattice gases",
+    "year": "1996"
+  },
+  "QWalkConnect06": {
+    "arxiv_id": "quant-ph/0606050",
+    "authors": [
+      "Frederick W. Strauch"
+    ],
+    "cited_by": [
+      "ContDiscWalk08"
+    ],
+    "claims": 3,
+    "doi": "10.1103/physreva.74.030301",
+    "file": "metadata/papers/QWalkConnect06.json",
+    "modules": [
+      "QatlibQuantumComputationalModels.Papers.QWalkConnect06.MainResults",
+      "QatlibQuantumComputationalModels.Papers.QWalkConnect06.MainResults.LeftContinuum",
+      "QatlibQuantumComputationalModels.Papers.QWalkConnect06.MainResults.PairedSteps"
+    ],
+    "supplemental_results": 47,
+    "theorems": 88,
+    "title": "Connecting the discrete and continuous-time quantum walks",
+    "year": "2006"
+  },
+  "QWalkDiff01": {
+    "arxiv_id": "quant-ph/0103020",
+    "authors": [
+      "Andrew M. Childs",
+      "Edward Farhi",
+      "Sam Gutmann"
+    ],
+    "cited_by": [
+      "ContDiscWalk08",
+      "HypercubeWalk01",
+      "QWalkGraphs00"
+    ],
+    "claims": 4,
+    "doi": "10.1023/A:1019609420309",
+    "file": "metadata/papers/QWalkDiff01.json",
+    "modules": [
+      "Qatlib.Papers.QWalkDiff01.MainResults.LimitingDistribution",
+      "Qatlib.Papers.QWalkDiff01.MainResults.TimeAverage",
+      "QatlibQuantumComputationalModels.Papers.QWalkDiff01.MainResults.ClassicalBound",
+      "QatlibQuantumComputationalModels.Papers.QWalkDiff01.MainResults.Defs",
+      "QatlibQuantumComputationalModels.Papers.QWalkDiff01.MainResults.EndpointAvg",
+      "QatlibQuantumComputationalModels.Papers.QWalkDiff01.MainResults.FourCycleCompression",
+      "QatlibQuantumComputationalModels.Papers.QWalkDiff01.MainResults.QuantumPropagation",
+      "QatlibQuantumComputationalModels.Papers.QWalkDiff01.MainResults.RightTreeChain",
+      "QatlibQuantumComputationalModels.Papers.QWalkDiff01.MainResults.Separation",
+      "QatlibQuantumComputationalModels.Papers.QWalkDiff01.MainResults.SpectralAmp",
+      "QatlibQuantumComputationalModels.Papers.QWalkDiff01.MainResults.SpectralReduction"
+    ],
+    "supplemental_results": 14,
+    "theorems": 78,
+    "title": "An example of the difference between quantum and classical random walks",
+    "year": "2001"
+  },
+  "QWalkGraphs00": {
+    "arxiv_id": "quant-ph/0012090",
+    "authors": [
+      "Dorit Aharonov",
+      "Andris Ambainis",
+      "Julia Kempe",
+      "Umesh Vazirani"
+    ],
+    "cited_by": [
+      "ContDiscWalk08",
+      "QWalkDiff01"
+    ],
+    "claims": 29,
+    "file": "metadata/papers/QWalkGraphs00.json",
+    "modules": [
+      "QatlibQuantumComputationalModels.Papers.QWalkGraphs00.MainResults.Amplify.Amplification",
+      "QatlibQuantumComputationalModels.Papers.QWalkGraphs00.MainResults.Amplify.AmplifiedTimes",
+      "QatlibQuantumComputationalModels.Papers.QWalkGraphs00.MainResults.Cayley",
+      "QatlibQuantumComputationalModels.Papers.QWalkGraphs00.MainResults.CoinedUnitary",
+      "QatlibQuantumComputationalModels.Papers.QWalkGraphs00.MainResults.Core",
+      "QatlibQuantumComputationalModels.Papers.QWalkGraphs00.MainResults.Cycle.CycleWalk",
+      "QatlibQuantumComputationalModels.Papers.QWalkGraphs00.MainResults.Distribution",
+      "QatlibQuantumComputationalModels.Papers.QWalkGraphs00.MainResults.General",
+      "QatlibQuantumComputationalModels.Papers.QWalkGraphs00.MainResults.LowerBound",
+      "QatlibQuantumComputationalModels.Papers.QWalkGraphs00.MainResults.Times"
+    ],
+    "supplemental_results": 8,
+    "theorems": 55,
+    "title": "Quantum Walks On Graphs",
+    "year": "2000"
+  },
+  "QWalkLine00": {
+    "arxiv_id": "quant-ph/0010117",
+    "authors": [
+      "Ashwin Nayak",
+      "Ashvin Vishwanath"
+    ],
+    "cited_by": [
+      "ContDiscWalk08",
+      "HypercubeWalk01",
+      "QWalkDiff01"
+    ],
+    "claims": 3,
+    "file": "metadata/papers/QWalkLine00.json",
+    "modules": [
+      "QatlibQuantumComputationalModels.Papers.QWalkLine00.MainResults.AsymptoticDistribution.AmplitudeReduction",
+      "QatlibQuantumComputationalModels.Papers.QWalkLine00.MainResults.AsymptoticDistribution.Basic",
+      "QatlibQuantumComputationalModels.Papers.QWalkLine00.MainResults.FiniteHadamardWalk",
+      "QatlibQuantumComputationalModels.Papers.QWalkLine00.MainResults.GeneralWalk",
+      "QatlibQuantumComputationalModels.Papers.QWalkLine00.MainResults.LinearMixing.Basic",
+      "QatlibQuantumComputationalModels.Papers.QWalkLine00.MainResults.LinearMixing.MixingCore",
+      "QatlibQuantumComputationalModels.Papers.QWalkLine00.MainResults.WalkModel.Basic",
+      "QatlibQuantumComputationalModels.Papers.QWalkLine00.MainResults.WalkModel.FamilyDerivatives",
+      "QatlibQuantumComputationalModels.Papers.QWalkLine00.MainResults.WalkModel.HadamardEigen",
+      "QatlibQuantumComputationalModels.Papers.QWalkLine00.MainResults.WalkModel.SpectralFacts",
+      "QatlibQuantumComputationalModels.Papers.QWalkLine00.MainResults.WalkModel.StationaryAndFamily"
+    ],
+    "supplemental_results": 10,
+    "theorems": 86,
+    "title": "Quantum Walk on the Line",
+    "year": "2000"
+  },
+  "ShallowAdvWu26": {
+    "arxiv_id": "2608.15545",
+    "authors": [
+      "Yusen Wu",
+      "Yukun Zhang",
+      "Xiaoming Zhang",
+      "Chuan Wang",
+      "Xiao Yuan"
+    ],
+    "cited_by": [],
+    "claims": 16,
+    "file": "metadata/papers/ShallowAdvWu26.json",
+    "modules": [
+      "QatlibQuantumComputationalModels.Papers.ShallowAdvWu26.ShallowPower.Arithmetic.ComputeCopyUncompute",
+      "QatlibQuantumComputationalModels.Papers.ShallowAdvWu26.ShallowPower.ClassicalHardness",
+      "QatlibQuantumComputationalModels.Papers.ShallowAdvWu26.ShallowPower.ClassicalSimulation.LogFeedbackSimulation",
+      "QatlibQuantumComputationalModels.Papers.ShallowAdvWu26.ShallowPower.Compilation.FanoutCompilation",
+      "QatlibQuantumComputationalModels.Papers.ShallowAdvWu26.ShallowPower.Crossbar.ParallelControlledRotation",
+      "QatlibQuantumComputationalModels.Papers.ShallowAdvWu26.ShallowPower.DLP.DLPLineSupport",
+      "QatlibQuantumComputationalModels.Papers.ShallowAdvWu26.ShallowPower.FeedbackHierarchy",
+      "QatlibQuantumComputationalModels.Papers.ShallowAdvWu26.ShallowPower.FeedbackLowerBound",
+      "QatlibQuantumComputationalModels.Papers.ShallowAdvWu26.ShallowPower.FeedbackLowerBound.WalshDegree",
+      "QatlibQuantumComputationalModels.Papers.ShallowAdvWu26.ShallowPower.FourierRecords",
+      "QatlibQuantumComputationalModels.Papers.ShallowAdvWu26.ShallowPower.LightCone",
+      "QatlibQuantumComputationalModels.Papers.ShallowAdvWu26.ShallowPower.Multiplier.CarrySetHoldReset",
+      "QatlibQuantumComputationalModels.Papers.ShallowAdvWu26.ShallowPower.Multiplier.PartialProduct",
+      "QatlibQuantumComputationalModels.Papers.ShallowAdvWu26.ShallowPower.SwapTest.SwapTestObservation",
+      "QatlibQuantumComputationalModels.Papers.ShallowAdvWu26.ShallowPower.Threshold.TwoDThreshold",
+      "QatlibQuantumComputationalModels.Papers.ShallowAdvWu26.ShallowPower.TotientBound.TotientLowerBound"
+    ],
+    "supplemental_results": 14,
+    "theorems": 115,
+    "title": "Quantum Advantage with Adaptive Shallow Circuits",
+    "year": "2026"
+  },
+  "SpoofedXEB24": {
+    "arxiv_id": "2405.00789",
+    "authors": [
+      "Andrew Tanggara",
+      "Mile Gu",
+      "Kishor Bharti"
+    ],
+    "cited_by": [],
+    "claims": 3,
+    "file": "metadata/papers/SpoofedXEB24.json",
+    "modules": [
+      "QatlibQuantumComputationalModels.Papers.SpoofedXEB24.MainResults.CycleTrace",
+      "QatlibQuantumComputationalModels.Papers.SpoofedXEB24.MainResults.FourierAlgebra",
+      "QatlibQuantumComputationalModels.Papers.SpoofedXEB24.MainResults.LemmaOne",
+      "QatlibQuantumComputationalModels.Papers.SpoofedXEB24.MainResults.PauliTrace"
+    ],
+    "supplemental_results": 20,
+    "theorems": 26,
+    "title": "Classically Spoofing System Linear Cross Entropy Score Benchmarking",
+    "year": "2024"
+  },
+  "UnitaryDigraph": {
+    "arxiv_id": "math.co/0205187",
+    "authors": [
+      "Simone Severini"
+    ],
+    "cited_by": [
+      "ContDiscWalk08"
+    ],
+    "claims": 20,
+    "doi": "10.1137/S0895479802410293",
+    "file": "metadata/papers/UnitaryDigraph.json",
+    "modules": [
+      "QatlibQuantumComputationalModels.Papers.UnitaryDigraph.MainResults.Cayley",
+      "QatlibQuantumComputationalModels.Papers.UnitaryDigraph.MainResults.Complete",
+      "QatlibQuantumComputationalModels.Papers.UnitaryDigraph.MainResults.CompleteLoopless",
+      "QatlibQuantumComputationalModels.Papers.UnitaryDigraph.MainResults.Defs",
+      "QatlibQuantumComputationalModels.Papers.UnitaryDigraph.MainResults.DirectedEuler",
+      "QatlibQuantumComputationalModels.Papers.UnitaryDigraph.MainResults.DisconnectedPattern",
+      "QatlibQuantumComputationalModels.Papers.UnitaryDigraph.MainResults.DisconnectedPatternUnitary",
+      "QatlibQuantumComputationalModels.Papers.UnitaryDigraph.MainResults.Eulerian.Corollary2",
+      "QatlibQuantumComputationalModels.Papers.UnitaryDigraph.MainResults.Eulerian.Theorem3",
+      "QatlibQuantumComputationalModels.Papers.UnitaryDigraph.MainResults.EulerianPatterns",
+      "QatlibQuantumComputationalModels.Papers.UnitaryDigraph.MainResults.ForestPatterns",
+      "QatlibQuantumComputationalModels.Papers.UnitaryDigraph.MainResults.LineDigraph.Corollary1",
+      "QatlibQuantumComputationalModels.Papers.UnitaryDigraph.MainResults.LineDigraph.Theorem2",
+      "QatlibQuantumComputationalModels.Papers.UnitaryDigraph.MainResults.LineRepresentation",
+      "QatlibQuantumComputationalModels.Papers.UnitaryDigraph.MainResults.LineUnitary",
+      "QatlibQuantumComputationalModels.Papers.UnitaryDigraph.MainResults.MatrixConnectivity",
+      "QatlibQuantumComputationalModels.Papers.UnitaryDigraph.MainResults.NoGo.Proposition1",
+      "QatlibQuantumComputationalModels.Papers.UnitaryDigraph.MainResults.NoGo.Proposition2",
+      "QatlibQuantumComputationalModels.Papers.UnitaryDigraph.MainResults.ParallelValencies",
+      "QatlibQuantumComputationalModels.Papers.UnitaryDigraph.MainResults.Permutation",
+      "QatlibQuantumComputationalModels.Papers.UnitaryDigraph.MainResults.PermutedPatterns",
+      "QatlibQuantumComputationalModels.Papers.UnitaryDigraph.MainResults.Quadrangular",
+      "QatlibQuantumComputationalModels.Papers.UnitaryDigraph.MainResults.RegularComponents",
+      "QatlibQuantumComputationalModels.Papers.UnitaryDigraph.MainResults.RegularSupport",
+      "QatlibQuantumComputationalModels.Papers.UnitaryDigraph.MainResults.RotatedDiagonal",
+      "QatlibQuantumComputationalModels.Papers.UnitaryDigraph.MainResults.SmallPatterns",
+      "QatlibQuantumComputationalModels.Papers.UnitaryDigraph.MainResults.SourceExamples",
+      "QatlibQuantumComputationalModels.Papers.UnitaryDigraph.MainResults.Specular",
+      "QatlibQuantumComputationalModels.Papers.UnitaryDigraph.MainResults.SpecularDirections",
+      "QatlibQuantumComputationalModels.Papers.UnitaryDigraph.MainResults.WalkReadout"
+    ],
+    "supplemental_results": 81,
+    "theorems": 196,
+    "title": "On the Digraph of a Unitary Matrix",
+    "year": "2002"
+  },
+  "UniversalWalk08": {
+    "arxiv_id": "0806.1972",
+    "authors": [
+      "Andrew M. Childs"
+    ],
+    "cited_by": [
+      "UniversalWalk12"
+    ],
+    "claims": 2,
+    "file": "metadata/papers/UniversalWalk08.json",
+    "modules": [
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk08.MainResults.AmplitudeStatistics",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk08.MainResults.Assembly",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk08.MainResults.CircuitDefs",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk08.MainResults.CircuitModel",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk08.MainResults.Composition",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk08.MainResults.Filter",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk08.MainResults.FilterRate",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk08.MainResults.Gadgets.BasisBlock",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk08.MainResults.Gadgets.CNOTWidget",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk08.MainResults.Gadgets.GateWidgets",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk08.MainResults.Gadgets.Separator",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk08.MainResults.GraphExamples",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk08.MainResults.Parameters.BoundStates",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk08.MainResults.Parameters.RunParameters",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk08.MainResults.ScatteringDefs",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk08.MainResults.ScatteringModel.ScatteringAmplitude",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk08.MainResults.UniversalComputer",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk08.MainResults.Universality",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk08.MainResults.WalkModel",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk08.MainResults.WalkModel.Basic",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk08.MainResults.WalkModel.MomentumStates"
+    ],
+    "supplemental_results": 87,
+    "theorems": 172,
+    "title": "Universal computation by quantum walk",
+    "year": "2008"
+  },
+  "UniversalWalk12": {
+    "arxiv_id": "1205.3782",
+    "authors": [
+      "Andrew M. Childs",
+      "David Gosset",
+      "Zak Webb"
+    ],
+    "cited_by": [],
+    "claims": 51,
+    "file": "metadata/papers/UniversalWalk12.json",
+    "modules": [
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk12.MainResults.ContractMath",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk12.MainResults.Fourier.Character",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk12.MainResults.Fourier.ConcreteEndpoints",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk12.MainResults.Fourier.Dirichlet",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk12.MainResults.Fourier.KernelBounds",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk12.MainResults.Fourier.SourceLemma5",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk12.MainResults.Fourier.SourceLemma6",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk12.MainResults.Fourier.WindowTransport",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk12.MainResults.Model.Evolution",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk12.MainResults.Model.SourceModel",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk12.MainResults.Product.SourceProposition2",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk12.MainResults.SingleParticle.SourceLemma1",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk12.MainResults.Truncation.Krylov",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk12.MainResults.Truncation.SourceLemma2",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk12.MainResults.Truncation.SourceProposition1",
+      "QatlibQuantumComputationalModels.Papers.UniversalWalk12.MainResults.TwoParticle.SourceLemma4"
+    ],
+    "supplemental_results": 2,
+    "theorems": 116,
+    "title": "Universal computation by multi-particle quantum walk",
+    "year": "2012"
   }
 }

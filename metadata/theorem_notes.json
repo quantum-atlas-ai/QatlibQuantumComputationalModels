@@ -1,0 +1,170 @@
+{
+  "Qatlib.Papers.ContDiscWalk08.MainResults.SimulationComplexity.SparseHamiltonian.degree_pos": {
+    "note": "The degree parameter of every sparse Hamiltonian is at least 1.",
+    "statement_sha256": "e870af078e64894fbadad1404ff7a7f0fdf7201a3acb1c0eec128a7580c3647a"
+  },
+  "Qatlib.Papers.ContDiscWalk08.MainResults.SimulationComplexity.SparseHamiltonian.entryBound_nonneg": {
+    "note": "The entry bound of every sparse Hamiltonian is nonnegative.",
+    "statement_sha256": "50bc64172ab106a2c05c5dc102e30000d16ee40e4a2f5ca66bf9be374761f0f7"
+  },
+  "Qatlib.Papers.ContDiscWalk08.MainResults.SimulationComplexity.SparseHamiltonian.entry_bound": {
+    "note": "Every matrix entry of a sparse Hamiltonian has norm at most its entry bound.",
+    "statement_sha256": "4e7238fb8cbadc832454327975ba5f5ad81727eeeffe05929d3ab8b64e51c0ca"
+  },
+  "Qatlib.Papers.ContDiscWalk08.MainResults.SimulationComplexity.SparseHamiltonian.isHermitian": {
+    "note": "The matrix H of every sparse Hamiltonian is Hermitian.",
+    "statement_sha256": "7907a78f60dc266e0b1b17863e6dc0b935566a1cc9536227b791a17ef701373d"
+  },
+  "Qatlib.Papers.ContDiscWalk08.MainResults.SimulationComplexity.SparseHamiltonian.row_sparse": {
+    "note": "For every sparse Hamiltonian and every row j, the number of nonzero entries in row j is at most its degree parameter.",
+    "statement_sha256": "1a1a7f551ffc7cbea2c7bb52c196837d7c2a11986c8e48e1201c26082a903e5e"
+  },
+  "Qatlib.Papers.ContDiscWalk08.MainResults.SimulationComplexity.TreeHamiltonian.column_attained": {
+    "note": "For every tree Hamiltonian, some column has columnTwoNorm equal to the parameter hParam.",
+    "statement_sha256": "136365c537c957ef55154a6ab70f84bddf119212124f6da71811678eb8928884"
+  },
+  "Qatlib.Papers.ContDiscWalk08.MainResults.SimulationComplexity.TreeHamiltonian.column_bound": {
+    "note": "For every tree Hamiltonian, the columnTwoNorm of each column is at most hParam.",
+    "statement_sha256": "d5d9d8bef33f066c8b8462572cbaffe912c6a05ee34da48d10f50641c26253e8"
+  },
+  "Qatlib.Papers.ContDiscWalk08.MainResults.SimulationComplexity.TreeHamiltonian.isHermitian": {
+    "note": "The matrix H of every tree Hamiltonian is Hermitian.",
+    "statement_sha256": "ea583eabb31d905a0e3b5e336246ba55c4dae0f863f33e50af053eb73ef328d9"
+  },
+  "Qatlib.Papers.ContDiscWalk08.MainResults.SimulationComplexity.TreeHamiltonian.support_tree": {
+    "note": "For every tree Hamiltonian, H and its parent function satisfy the predicate IsRootedTreeSupport.",
+    "statement_sha256": "992bf5ae7cd194ed3251c8feb17451eaf593f5956dbc0332086347e573360f43"
+  },
+  "Qatlib.Papers.ContDiscWalk08.MainResults.WalkSpectrum.WalkSetup.absNorm_pos": {
+    "note": "The absNorm parameter of every walk setup is strictly positive.",
+    "statement_sha256": "2fa994766b7c358469d24ef97aab06c86e5034dfc696e4781cf9ba5aa74e7af4"
+  },
+  "Qatlib.Papers.ContDiscWalk08.MainResults.WalkSpectrum.WalkSetup.gram": {
+    "note": "For every walk setup, the conjugate transpose of T times SwapGate times T equals the scalar inverse of absNorm multiplied by H.",
+    "statement_sha256": "154f903224b4ca6517d3388afd6a1cf8deea0af87a7d401848f441d01a046d59"
+  },
+  "Qatlib.Papers.ContDiscWalk08.MainResults.WalkSpectrum.WalkSetup.isHermitian": {
+    "note": "The matrix H of every walk setup is Hermitian.",
+    "statement_sha256": "494135aa69f52a3bbd534cb42fd1cdb41704543934817da0a1af5ead25d8aa11"
+  },
+  "Qatlib.Papers.ContDiscWalk08.MainResults.WalkSpectrum.WalkSetup.isometry": {
+    "note": "For every walk setup, the conjugate transpose of T times T equals the identity matrix.",
+    "statement_sha256": "4bfaaae9299d0278a90a0f51ee98b11ef286511aa3e811ada7cfe4e2d8e1a97b"
+  },
+  "Qatlib.Papers.ContDiscWalk08.SwapEmbedding.GramData.C_pos": {
+    "note": "The parameter C of every GramData object is strictly positive.",
+    "statement_sha256": "c0c931da854c134485727cf4b3cb9dce25c9b0da86e7343de3119c5fe854ebe2"
+  },
+  "Qatlib.Papers.ContDiscWalk08.SwapEmbedding.GramData.d_pos": {
+    "note": "For every GramData object and every index j, the value d j is strictly positive.",
+    "statement_sha256": "d6471cd36b4b706029e4109ae04f766e254e457130466776a4bb209791f24033"
+  },
+  "Qatlib.Papers.ContDiscWalk08.SwapEmbedding.GramData.isHermitian": {
+    "note": "The matrix H of every GramData object is Hermitian.",
+    "statement_sha256": "6241015ce8a0e64337cef404eb0a9bd37c18383695b0802c0a8fd80694bb5bde"
+  },
+  "Qatlib.Papers.ContDiscWalk08.SwapEmbedding.GramData.perron": {
+    "note": "For every GramData object and every index j, the sum over k of the norm of H j k times d k equals C times d j.",
+    "statement_sha256": "7696f9ed215d4cf21098688ec4d57c4b4a87d3d1828ba17de74ada840a805cac"
+  },
+  "Qatlib.Papers.ContDiscWalk08.SwapEmbedding.GramData.s_cross": {
+    "note": "For every GramData object and all indices j and k, the complex conjugate of s j k times s k j equals H j k.",
+    "statement_sha256": "07442009cb93109d687599afbe124beceb69b67897f33cd5bf86d45d1d66b868"
+  },
+  "Qatlib.Papers.ContDiscWalk08.SwapEmbedding.GramData.s_mod": {
+    "note": "For every GramData object and all indices j and k, the complex conjugate of s j k times s j k equals the complex coercion of ‖H j k‖ times d k divided by d j.",
+    "statement_sha256": "9faba79e8f54bf8e9b51642d8b7c652a82f32debfab54881794058736eeec8cc"
+  },
+  "Qatlib.Papers.ContDiscWalk08.SwapEmbedding.LazyData.bot_orthonormal": {
+    "note": "For every LazyData object, the Inner product of bot j and bot k is 1 when j = k and 0 otherwise.",
+    "statement_sha256": "db3383ce89b530a1aa623ed361eabb18be3219639af83e91109a88f6b364a252"
+  },
+  "Qatlib.Papers.ContDiscWalk08.SwapEmbedding.LazyData.bot_psi": {
+    "note": "For every LazyData object, each bottom state bot j is Inner-orthogonal to each base Gram state gramState k.",
+    "statement_sha256": "564abaedfe92544ce40a9cca27382375ced89cd9e29a3b44625e53c9a0959e1e"
+  },
+  "Qatlib.Papers.ContDiscWalk08.SwapEmbedding.LazyData.bot_swap_bot": {
+    "note": "For every LazyData object, the Inner product of bot j with the SwapGate image of bot k is zero for all indices j and k.",
+    "statement_sha256": "071d210e191cde139a387c697e7c93d20aff133378cbeaac6d24af3cd53972e3"
+  },
+  "Qatlib.Papers.ContDiscWalk08.SwapEmbedding.LazyData.bot_swap_psi": {
+    "note": "For every LazyData object, the Inner product of bot j with the SwapGate image of gramState k is zero for all indices j and k.",
+    "statement_sha256": "052f84823955bcc16cadec4dcaf56a875f80356fe8310689acf6d1fb003c18fd"
+  },
+  "Qatlib.Papers.ContDiscWalk08.SwapEmbedding.LazyData.psi_bot": {
+    "note": "For every LazyData object, each base Gram state gramState j is Inner-orthogonal to each bottom state bot k.",
+    "statement_sha256": "271cce14ba131d0491eca5636824c81221282bd77ec84b2a670df4d957fd2113"
+  },
+  "Qatlib.Papers.ContDiscWalk08.SwapEmbedding.LazyData.psi_swap_bot": {
+    "note": "For every LazyData object, the Inner product of gramState j with the SwapGate image of bot k is zero for all indices j and k.",
+    "statement_sha256": "53d7a1453c10cce6fef62ad932beaf3639668ead5ff8804eeaf55be344858ed4"
+  },
+  "Qatlib.Papers.ContDiscWalk08.TreeSimulation.RootedTree.depth_root": {
+    "note": "The depth assigned to the root of every rooted tree is zero.",
+    "statement_sha256": "d9e21bff0e2228a247939a4771d25afe29f7c012437df49dcfd800630913e19f"
+  },
+  "Qatlib.Papers.ContDiscWalk08.TreeSimulation.RootedTree.parent_depth": {
+    "note": "In every rooted tree, if q is the parent of v, then the depth of v is one greater than the depth of q.",
+    "statement_sha256": "40f915f08c0ede528f4b122eb21ce68aafcfd199e6978763273887fb42b79736"
+  },
+  "Qatlib.Papers.FermionicComp00.MainResults.GeometricLocality.sourceGraph.noLoop": {
+    "note": "For every sourceGraph parameterized by m and every edge in its edges field, the two components of that edge are distinct.",
+    "statement_sha256": "142ffe1ebb573dda9cd918ad93acb2ccff09b4ca3a7943385d9e23fee771508e"
+  },
+  "Qatlib.Papers.FermionicComp00.MainResults.GeometricLocality.sourceGraph.symm": {
+    "note": "For every sourceGraph parameterized by m and every edge in its edges field, the edge with its components reversed also belongs to the edges field.",
+    "statement_sha256": "a53a6fc095d6d2592923f75034d79d89e35391298ea15027ad960b95155a90d9"
+  },
+  "Qatlib.Papers.GinibrePerm26.MainResults.instBorelSpaceQuaternion": {
+    "note": "The real quaternions Quaternion ℝ form a Borel space.",
+    "statement_sha256": "00ac9b1c8a9f5fd91dba9c100a978c29f0cd19ac587b21a0fae7f3bdc51dc6f0"
+  },
+  "Qatlib.Papers.QWalkGraphs00.MainResults.Amplify.AmplificationStep.contract": {
+    "note": "For an AmplificationStep on a finite type V, every real-valued zero-sum function τ satisfies l1Norm(stochStep P τ) ≤ ε · l1Norm τ.",
+    "statement_sha256": "d301f3418faf0766dc130850e52a5650a52e5bf71b2a305597f278b70bac449b"
+  },
+  "Qatlib.Papers.QWalkGraphs00.MainResults.Amplify.AmplificationStep.pi_fixed": {
+    "note": "In an AmplificationStep, stochStep P fixes π, meaning stochStep P π = π.",
+    "statement_sha256": "a17076c16f7c21b7d35716e240bf3b7aaae7bb68f223e3ef7b00b09250afa5b9"
+  },
+  "Qatlib.Papers.QWalkGraphs00.MainResults.Amplify.AmplificationStep.row_sum": {
+    "note": "For every v in the finite type V of an AmplificationStep, the values P(v,u) over all u sum to 1.",
+    "statement_sha256": "a1fd0b3c86fb3215cf8acecf5285413ba6c41d1f689a16fc560f914c95e62573"
+  },
+  "Qatlib.Papers.ShallowAdvWu26.ShallowPower.Crossbar.CrossbarCircuit.action_eq": {
+    "note": "For every CrossbarCircuit, Boolean input x, and index k, the circuit action at k equals the crossbar targetRotationPhase applied to θ, x, and k.",
+    "statement_sha256": "9f979c5ebc48188876deff47c6977cd4744da384a7d28ff79dcac8008957329e"
+  },
+  "Qatlib.Papers.ShallowAdvWu26.ShallowPower.Crossbar.CrossbarCircuit.depth_eq": {
+    "note": "For every CrossbarCircuit, its coherent depth equals crossbarCoherentDepth.",
+    "statement_sha256": "a905a29c516fea52dbc87dbb99479f82a7e56fdc89559712a26055400a47fcdf"
+  },
+  "Qatlib.Papers.ShallowAdvWu26.ShallowPower.Crossbar.CrossbarCircuit.rounds_eq": {
+    "note": "For every CrossbarCircuit, its number of rounds equals crossbarRounds.",
+    "statement_sha256": "d6459a749d176b60f9fa3f70aa9562b0a0366b9fbc0a0ea0794c10a928faca28"
+  },
+  "Qatlib.Papers.ShallowAdvWu26.ShallowPower.Crossbar.CrossbarCircuit.sites_eq": {
+    "note": "For every CrossbarCircuit with parameters m and K, its number of sites equals crossbarSites m K.",
+    "statement_sha256": "5e4194d3976a2bf04710b9f6dc91dc19fd8873857d5bd838234e4503fc5e74b4"
+  },
+  "Qatlib.Papers.ShallowAdvWu26.ShallowPower.Threshold.TwoDThresholdImplementation.action_eq": {
+    "note": "For every TwoDThresholdImplementation and Boolean input x, its action on x equals thresholdGate τ x.",
+    "statement_sha256": "fb7992d1d136afe748f03da05daafab0de25c2095220557a6d6445ec392ed82a"
+  },
+  "Qatlib.Papers.ShallowAdvWu26.ShallowPower.Threshold.TwoDThresholdImplementation.depth_eq": {
+    "note": "For every TwoDThresholdImplementation, its coherent depth equals thresholdCoherentDepth.",
+    "statement_sha256": "1cbc57c6679880ef3529d7c991d35e2209cdbd6cffa5c002ab9763e4a86516fd"
+  },
+  "Qatlib.Papers.ShallowAdvWu26.ShallowPower.Threshold.TwoDThresholdImplementation.rounds_eq": {
+    "note": "Every two-dimensional threshold implementation has exactly the number of rounds given by thresholdRounds.",
+    "statement_sha256": "cc8b7ad25cd6715d3040f0679e44195e6e57e22c9e2db91b2ad3ab9998b45eea"
+  },
+  "Qatlib.Papers.ShallowAdvWu26.ShallowPower.Threshold.TwoDThresholdImplementation.sites_le": {
+    "note": "Every two-dimensional threshold implementation with parameters m and τ has at most (m + 1)² sites.",
+    "statement_sha256": "18936be1e325e5f851bc28575cfbe190e73248315bcd91ff3dfa251f36ba71f4"
+  },
+  "Qatlib.Papers.UniversalWalk08.MainResults.CircuitDefs.GateCircuit.gates_unitary": {
+    "note": "For every gate circuit on n qubits, every gate in its gate list belongs to the group denoted 𝐔[Fin (2^n)].",
+    "statement_sha256": "1473b6382f0a60dc885c8e504e17906303bfe14026a8999b238bab34f322c43d"
+  }
+}
