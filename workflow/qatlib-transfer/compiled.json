@@ -1,0 +1,49 @@
+{
+  "run": 49832575963,
+  "attempt": 1,
+  "url": "https://github.com/quantum-atlas-ai/QatlibQuantumComputationalModels/actions/runs/49832575963",
+  "commit": "9bfb1a0d538eb5984b76ed0e9d98bd179c26faf0",
+  "artifact": 17017436830,
+  "digest": "sha256:716ba1425b9942b4b12a79af983c74e9cce853e03d4af41bbde73bc80ae9d0af",
+  "declarations_sha256": "ab6c705196921025be2d2f76bd92cd21a446c9964ebb0d871c502642ec6ab0cf",
+  "modules": 198,
+  "declarations": 1594,
+  "comparison": {
+    "raw_sha256": "9763420740f6eaf5a2c02bbdb7d98bbd73dfdb2b79d065060e6da105fc09e19c",
+    "tool_sha256": "99ac263dc8ed0673e98a243d16e1c4ecdd7eff7fae556b00b95b712cf90d55d3",
+    "old_declaration_sha256": "44eb7afe183674f046ba4c9c41f36cddc1fd5947e98a17cadb7215e3a7a7fc7c",
+    "modules": {
+      "QatlibQuantumComputationalModels.Papers.QWalkGraphs00.MainResults.CoinedUnitary": "Qatlib.Papers.QWalkGraphs00.MainResults.CoinedUnitary",
+      "QatlibQuantumComputationalModels.Papers.UnitaryDigraph.MainResults.Complete": "Qatlib.Papers.UnitaryDigraph.MainResults.Complete"
+    },
+    "exit_code": 0,
+    "mismatches": {}
+  },
+  "statement_renderings": {
+    "Qatlib.Papers.QWalkGraphs00.MainResults.cayley_step_unitary": {
+      "module": "QatlibQuantumComputationalModels.Papers.QWalkGraphs00.MainResults.CoinedUnitary",
+      "previous_sha256": "579075ff542456cc20e1e22ad4082286d32c547729d685e5cd327c092786d3ac",
+      "actual_sha256": "c3244fd2c726356ff652a49578426f6c9a78ae0b9b48bb91b917dcf9cd7704b9"
+    },
+    "Qatlib.Papers.QWalkGraphs00.MainResults.cycle_step_unitary": {
+      "module": "QatlibQuantumComputationalModels.Papers.QWalkGraphs00.MainResults.CoinedUnitary",
+      "previous_sha256": "5e6f40b6c9306adcd29d6e53cb20c40f504669eed1a93127d262e44a8bce6601",
+      "actual_sha256": "d486776b0e4c9fbf1c614b2f513a81b512dca415a1e48be5f0e60e12f1ded503"
+    },
+    "Qatlib.Papers.QWalkGraphs00.MainResults.hadamard_coin_unitary": {
+      "module": "QatlibQuantumComputationalModels.Papers.QWalkGraphs00.MainResults.CoinedUnitary",
+      "previous_sha256": "d8d9bb546690b61ddb0828ac0ee0ee91791bbd1db196e44bc97881380c66f830",
+      "actual_sha256": "80f8425c41f2c0e2421764e911f3c9c426801e1befc292794fd23a999ae99f12"
+    },
+    "Qatlib.Papers.QWalkGraphs00.MainResults.vertex_shift_unitary": {
+      "module": "QatlibQuantumComputationalModels.Papers.QWalkGraphs00.MainResults.CoinedUnitary",
+      "previous_sha256": "d2dae9de233af55fd8d3e5afd045db8093bc644da42f7a1d00c094e5f47da121",
+      "actual_sha256": "3710aca5feaaa8093bf4941dcee369d4f6a9455d8be25d76e9236534a47d9214"
+    },
+    "Qatlib.Papers.UnitaryDigraph.MainResults.Complete.completeMat_unitary": {
+      "module": "QatlibQuantumComputationalModels.Papers.UnitaryDigraph.MainResults.Complete",
+      "previous_sha256": "bfa57cbf5ccbff730e9ee996aba1fee06a751d97d803670f35122141036b3c34",
+      "actual_sha256": "e96796c9444ef96a106c699129742d4a36b0448d928741507d4ed7d448bb3260"
+    }
+  }
+}

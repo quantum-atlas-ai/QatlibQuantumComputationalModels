@@ -5416,11 +5416,11 @@
         "Qatlib.Papers.QWalkGraphs00.MainResults.Times.theorem_3_12": "b12f8fbf8d07aba1c01121a5bf2bf801a49dafa35a5000a3e92040c3307b7006",
         "Qatlib.Papers.QWalkGraphs00.MainResults.cayley_step_eq_coin_shift": "f94f3a403425ee7dcf865ef4706870bd273fd0caebe2feddc616f8edc7a61203",
         "Qatlib.Papers.QWalkGraphs00.MainResults.cayley_step_intertwine": "1ce6ed5474a8fc47c6c807407cec18b4975bc17f57d013db50d7edd7c2ae4132",
-        "Qatlib.Papers.QWalkGraphs00.MainResults.cayley_step_unitary": "579075ff542456cc20e1e22ad4082286d32c547729d685e5cd327c092786d3ac",
+        "Qatlib.Papers.QWalkGraphs00.MainResults.cayley_step_unitary": "c3244fd2c726356ff652a49578426f6c9a78ae0b9b48bb91b917dcf9cd7704b9",
         "Qatlib.Papers.QWalkGraphs00.MainResults.cycle_step_eq_shift_coin": "4c957dc804427863f1c0474309aafdc669176fe527a6758c55f3ce008a6b28cd",
-        "Qatlib.Papers.QWalkGraphs00.MainResults.cycle_step_unitary": "5e6f40b6c9306adcd29d6e53cb20c40f504669eed1a93127d262e44a8bce6601",
-        "Qatlib.Papers.QWalkGraphs00.MainResults.hadamard_coin_unitary": "d8d9bb546690b61ddb0828ac0ee0ee91791bbd1db196e44bc97881380c66f830",
-        "Qatlib.Papers.QWalkGraphs00.MainResults.vertex_shift_unitary": "d2dae9de233af55fd8d3e5afd045db8093bc644da42f7a1d00c094e5f47da121"
+        "Qatlib.Papers.QWalkGraphs00.MainResults.cycle_step_unitary": "d486776b0e4c9fbf1c614b2f513a81b512dca415a1e48be5f0e60e12f1ded503",
+        "Qatlib.Papers.QWalkGraphs00.MainResults.hadamard_coin_unitary": "80f8425c41f2c0e2421764e911f3c9c426801e1befc292794fd23a999ae99f12",
+        "Qatlib.Papers.QWalkGraphs00.MainResults.vertex_shift_unitary": "3710aca5feaaa8093bf4941dcee369d4f6a9455d8be25d76e9236534a47d9214"
       },
       "source_statement_sha256": {
         "Qatlib.Papers.QWalkGraphs00.MainResults.Amplify.AmplificationStep.contract": "d301f3418faf0766dc130850e52a5650a52e5bf71b2a305597f278b70bac449b",
@@ -7020,7 +7020,7 @@
         "Qatlib.Papers.UnitaryDigraph.MainResults.Cayley.ncard_cayley_out": "2513496e575877ae057c115e958d619f261152d9db59f753e3cc657cf84c3ca4",
         "Qatlib.Papers.UnitaryDigraph.MainResults.Complete.completeMat_apply": "4a25dbcf03e8b3fd83cc5f5e8ff694b8634bfac0fa5253e0e2dd280fbb1b4260",
         "Qatlib.Papers.UnitaryDigraph.MainResults.Complete.completeMat_ne_zero": "74f1504d03554ef9173003122f725e75f5580cbd0831b7309c8b3be832bc5c1c",
-        "Qatlib.Papers.UnitaryDigraph.MainResults.Complete.completeMat_unitary": "bfa57cbf5ccbff730e9ee996aba1fee06a751d97d803670f35122141036b3c34",
+        "Qatlib.Papers.UnitaryDigraph.MainResults.Complete.completeMat_unitary": "e96796c9444ef96a106c699129742d4a36b0448d928741507d4ed7d448bb3260",
         "Qatlib.Papers.UnitaryDigraph.MainResults.Complete.isUnitaryDigraph_of_fiber_complete": "5f6cff64b8d6e2dcc0afde86203a3f963159d5ad1833fd433942a254c193b2fa",
         "Qatlib.Papers.UnitaryDigraph.MainResults.Complete.lemma3": "09c8b3e59c906216fa44b9d58cbd9fea34a6f1df0288823f578d0037e304b721",
         "Qatlib.Papers.UnitaryDigraph.MainResults.Complete.shift_key": "08c8344e4efc81666aa8dc7a9dd66c9015bdb735057f101d6720a018116b5025",
@@ -9010,5 +9010,6 @@
     }
   },
   "updated_modules": [],
-  "shared_index_sha256": "5071b2ed26e2ebc8e130506cb7c16ef30a6bca48b78e11f7e585d7580e23cf77"
+  "shared_index_sha256": "5071b2ed26e2ebc8e130506cb7c16ef30a6bca48b78e11f7e585d7580e23cf77",
+  "compiled_comparison_sha256": "ad8003f29a2b355472668c275e120ad033ffa69f59aad72bec33bc42999f6dae"
 }

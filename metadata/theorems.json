@@ -14061,8 +14061,8 @@
         "paper_id": "QWalkGraphs00"
       }
     ],
-    "statement": "theorem cayley_step_unitary : ∀ {A : Type u_1} {ι : Type u_2} [inst : AddCommGroup A] [inst_1 : Fintype A] [inst_2 : DecidableEq A]\n  [inst_3 : Fintype ι] [inst_4 : DecidableEq ι] (C : Matrix ι ι ℂ) (shift : ι → A),\n  C ∈ Matrix.unitaryGroup ι ℂ →\n    Qatlib.Papers.QWalkGraphs00.MainResults.Cayley.cayleyStep C shift ∈ Matrix.unitaryGroup (ι × A) ℂ",
-    "statement_sha256": "579075ff542456cc20e1e22ad4082286d32c547729d685e5cd327c092786d3ac"
+    "statement": "theorem cayley_step_unitary : ∀ {A : Type u_1} {ι : Type u_2} [inst : AddCommGroup A] [inst_1 : Fintype A] [inst_2 : DecidableEq A]\n  [inst_3 : Fintype ι] [inst_4 : DecidableEq ι] (C : Matrix ι ι ℂ) (shift : ι → A),\n  C ∈ 𝐔[ι] → Qatlib.Papers.QWalkGraphs00.MainResults.Cayley.cayleyStep C shift ∈ 𝐔[ι × A]",
+    "statement_sha256": "c3244fd2c726356ff652a49578426f6c9a78ae0b9b48bb91b917dcf9cd7704b9"
   },
   "Qatlib.Papers.QWalkGraphs00.MainResults.cycle_step_eq_shift_coin": {
     "file": "QatlibQuantumComputationalModels/Papers/QWalkGraphs00/MainResults/CoinedUnitary.lean",
@@ -14093,8 +14093,8 @@
         "paper_id": "QWalkGraphs00"
       }
     ],
-    "statement": "theorem cycle_step_unitary : ∀ (n : ℕ) [inst : NeZero n],\n  Qatlib.Papers.QWalkGraphs00.MainResults.Cycle.cycleStep n ∈ Matrix.unitaryGroup (Fin 2 × ZMod n) ℂ",
-    "statement_sha256": "5e6f40b6c9306adcd29d6e53cb20c40f504669eed1a93127d262e44a8bce6601"
+    "statement": "theorem cycle_step_unitary : ∀ (n : ℕ) [inst : NeZero n], Qatlib.Papers.QWalkGraphs00.MainResults.Cycle.cycleStep n ∈ 𝐔[Fin 2 × ZMod n]",
+    "statement_sha256": "d486776b0e4c9fbf1c614b2f513a81b512dca415a1e48be5f0e60e12f1ded503"
   },
   "Qatlib.Papers.QWalkGraphs00.MainResults.hadamard_coin_unitary": {
     "file": "QatlibQuantumComputationalModels/Papers/QWalkGraphs00/MainResults/CoinedUnitary.lean",
@@ -14109,8 +14109,8 @@
         "paper_id": "QWalkGraphs00"
       }
     ],
-    "statement": "theorem hadamard_coin_unitary : Qatlib.Papers.QWalkGraphs00.MainResults.Cycle.hadamardCoin ∈ Matrix.unitaryGroup (Fin 2) ℂ",
-    "statement_sha256": "d8d9bb546690b61ddb0828ac0ee0ee91791bbd1db196e44bc97881380c66f830"
+    "statement": "theorem hadamard_coin_unitary : Qatlib.Papers.QWalkGraphs00.MainResults.Cycle.hadamardCoin ∈ 𝐔[Fin 2]",
+    "statement_sha256": "80f8425c41f2c0e2421764e911f3c9c426801e1befc292794fd23a999ae99f12"
   },
   "Qatlib.Papers.QWalkGraphs00.MainResults.vertex_shift_unitary": {
     "file": "QatlibQuantumComputationalModels/Papers/QWalkGraphs00/MainResults/CoinedUnitary.lean",
@@ -14125,8 +14125,8 @@
         "paper_id": "QWalkGraphs00"
       }
     ],
-    "statement": "theorem vertex_shift_unitary : ∀ {A : Type u_1} {ι : Type u_2} [inst : AddCommGroup A] [inst_1 : Fintype A] [inst_2 : DecidableEq A]\n  [inst_3 : Fintype ι] [inst_4 : DecidableEq ι] (shift : ι → A),\n  Qatlib.Papers.QWalkGraphs00.MainResults.vertexShiftMatrix shift ∈ Matrix.unitaryGroup (ι × A) ℂ",
-    "statement_sha256": "d2dae9de233af55fd8d3e5afd045db8093bc644da42f7a1d00c094e5f47da121"
+    "statement": "theorem vertex_shift_unitary : ∀ {A : Type u_1} {ι : Type u_2} [inst : AddCommGroup A] [inst_1 : Fintype A] [inst_2 : DecidableEq A]\n  [inst_3 : Fintype ι] [inst_4 : DecidableEq ι] (shift : ι → A),\n  Qatlib.Papers.QWalkGraphs00.MainResults.vertexShiftMatrix shift ∈ 𝐔[ι × A]",
+    "statement_sha256": "3710aca5feaaa8093bf4941dcee369d4f6a9455d8be25d76e9236534a47d9214"
   },
   "Qatlib.Papers.QWalkLine00.MainResults.abs_sin_div_sqrtTwo_le": {
     "file": "QatlibQuantumComputationalModels/Papers/QWalkLine00/MainResults/WalkModel/SpectralFacts.lean",
@@ -17820,8 +17820,8 @@
         "paper_id": "UnitaryDigraph"
       }
     ],
-    "statement": "theorem completeMat_unitary : ∀ (n : ℕ), 0 < n → Qatlib.Papers.UnitaryDigraph.MainResults.Complete.completeMat n ∈ Matrix.unitaryGroup (Fin n) ℂ",
-    "statement_sha256": "bfa57cbf5ccbff730e9ee996aba1fee06a751d97d803670f35122141036b3c34"
+    "statement": "theorem completeMat_unitary : ∀ (n : ℕ), 0 < n → Qatlib.Papers.UnitaryDigraph.MainResults.Complete.completeMat n ∈ 𝐔[Fin n]",
+    "statement_sha256": "e96796c9444ef96a106c699129742d4a36b0448d928741507d4ed7d448bb3260"
   },
   "Qatlib.Papers.UnitaryDigraph.MainResults.Complete.isUnitaryDigraph_of_fiber_complete": {
     "file": "QatlibQuantumComputationalModels/Papers/UnitaryDigraph/MainResults/Complete.lean",
