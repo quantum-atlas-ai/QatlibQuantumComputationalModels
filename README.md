@@ -4,6 +4,8 @@
 
 Quantum walks, random-circuit sampling and linear-optical sampling. The [scope](workflow/scope.json) assigns 309 [candidate papers](workflow/candidates.csv) to this repository. None have been admitted or registered. The Lean root has no domain declarations. Batch 40 is the final audit.
 
+We formalize original research papers. Reviews, surveys, tutorials, lecture notes and textbooks help locate primary sources. They remain available for citation and do not count as new formalization targets.
+
 | Group | Topic | Candidates | Batches |
 |---|---|---:|---:|
 | D04 | Discrete- and continuous-time quantum walks | 103 | 1–13 |
