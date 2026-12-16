@@ -1,0 +1,116 @@
+{
+  "paper_id": "CycleMix07",
+  "source_sha256": "52b53bf83df8ed8eb3210526979e0ad76a219c6e0037b3d19286adc001cb1038",
+  "library_commit": "af0a91ec0fa00468b3895ed8056bcf907afc9127",
+  "dimensions": {
+    "math": {
+      "target": "Instantaneous and average mixing on cycles and abelian circulants.",
+      "boundary": "Exact four-cycle spectral calculation using the time-average identity (8). The general mixing theorems and the limit calculation are outside the proof.",
+      "claims": {
+        "c001": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c002": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumComputationalModels.Papers.CycleMix07.MainResults.initial_split": {
+              "coverage": "restricted",
+              "note": "Eqs. (8) and (35) at n = 4. The exact average differs from uniform. Deriving the time-average identity itself and the general circulant claim remain open."
+            },
+            "QatlibQuantumComputationalModels.Papers.CycleMix07.MainResults.eigencomponents": {
+              "coverage": "restricted",
+              "note": "Eqs. (8) and (35) at n = 4. The exact average differs from uniform. Deriving the time-average identity itself and the general circulant claim remain open."
+            },
+            "QatlibQuantumComputationalModels.Papers.CycleMix07.MainResults.average_entries": {
+              "coverage": "restricted",
+              "note": "Eqs. (8) and (35) at n = 4. The exact average differs from uniform. Deriving the time-average identity itself and the general circulant claim remain open."
+            },
+            "QatlibQuantumComputationalModels.Papers.CycleMix07.MainResults.four_cycle_distance": {
+              "coverage": "restricted",
+              "note": "Eqs. (8) and (35) at n = 4. The exact average differs from uniform. Deriving the time-average identity itself and the general circulant claim remain open."
+            }
+          }
+        },
+        "c003": {
+          "core": true,
+          "extent": "open",
+          "evidence": {}
+        },
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumComputationalModels.Papers.CycleMix07.MainResults.family_distance_bound": {
+              "coverage": "restricted",
+              "note": "The 4/n estimate assumes the deviation profile with at most two exceptional vertices. The spectral derivation of the profile for general n remains open."
+            }
+          }
+        }
+      }
+    },
+    "circuit": {
+      "reason": "The paper treats adjacency-generated continuous time evolution without gate synthesis.",
+      "claims": {}
+    },
+    "asymptotic": {
+      "target": "O(1/n) discrepancy on cycles.",
+      "boundary": "The 4/n upper bound is proved under the two-level deviation profile. Its general spectral derivation remains open.",
+      "claims": {
+        "c004": {
+          "core": true,
+          "extent": "restricted",
+          "evidence": {
+            "QatlibQuantumComputationalModels.Papers.CycleMix07.MainResults.family_distance_bound": {
+              "coverage": "restricted",
+              "note": "The 4/n estimate assumes the deviation profile with at most two exceptional vertices. The spectral derivation of the profile for general n remains open."
+            }
+          }
+        }
+      }
+    },
+    "resource": {
+      "reason": "The paper does not assert a gate, query, or memory bound.",
+      "claims": {}
+    }
+  },
+  "extraction": {
+    "kind": "original_theory",
+    "contributions": {
+      "PDF pp. 7–8, Theorem 7": [
+        "c001"
+      ],
+      "PDF pp. 4 and 10, Eq. (8), Theorem 10 and Corollary 11": [
+        "c002"
+      ],
+      "PDF pp. 4 and 10–11, distance definition, Theorem 12 and Eqs. (35)–(36)": [
+        "c003"
+      ],
+      "PDF pp. 1–3, abstract and introduction": [
+        "c004"
+      ]
+    },
+    "checks": {
+      "c001": {
+        "test": "The four-cycle is excluded by the u ≥ 3 requirement for powers of two. No contradiction with Theorem 7 follows.",
+        "errata": []
+      },
+      "c002": {
+        "test": "At the origin the mass 3/8 differs from 1/4, supporting non-uniformity for this cycle.",
+        "errata": []
+      },
+      "c003": {
+        "test": "With the page 4 convention the four deviations add to 1/2. Halving makes the threshold tight.",
+        "errata": [
+          "e001"
+        ]
+      },
+      "c004": {
+        "test": "One failed constant at n=4 cannot refute a big-O claim. A two-level profile with k ≤ 2 gives the conditional estimate 4/n.",
+        "errata": []
+      }
+    }
+  }
+}

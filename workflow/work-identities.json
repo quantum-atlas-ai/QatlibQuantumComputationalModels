@@ -1,3 +1,18 @@
 {
-  "works": []
+  "works": [
+    {
+      "id": "arxiv:0708.2096",
+      "aliases": [],
+      "source_version": "0708.2096v1",
+      "source_sha256": "52b53bf83df8ed8eb3210526979e0ad76a219c6e0037b3d19286adc001cb1038",
+      "implementations": [
+        {
+          "library": "QatlibQuantumComputationalModels",
+          "paper_path": "metadata/papers/CycleMix07.json",
+          "lean_commit": "af0a91ec0fa00468b3895ed8056bcf907afc9127",
+          "rating_source": "paper_record"
+        }
+      ]
+    }
+  ]
 }

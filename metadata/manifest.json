@@ -4,7 +4,7 @@
     {
       "repository": "quantum-atlas-ai/QatlibQuantumComputationalModels",
       "namespace": "QatlibQuantumComputationalModels",
-      "commit": "2be1d513d6582d48e0e2507fdc339afdbf397be6",
+      "commit": "af0a91ec0fa00468b3895ed8056bcf907afc9127",
       "lean_toolchain": "leanprover/lean4:v4.35.0"
     },
     {

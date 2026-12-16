@@ -1,0 +1,51 @@
+{
+  "paper_id": "CycleMix07",
+  "library_commit": "af0a91ec0fa00468b3895ed8056bcf907afc9127",
+  "source_sha256": "52b53bf83df8ed8eb3210526979e0ad76a219c6e0037b3d19286adc001cb1038",
+  "delivery": "individual results and findings",
+  "accepted_claim_scopes": [
+    "c002",
+    "c004"
+  ],
+  "findings": [
+    "e001"
+  ],
+  "open_claims": [
+    "c001",
+    "c003"
+  ],
+  "claims": {
+    "c001": {
+      "rank": "D",
+      "aspects": {
+        "math": "D"
+      },
+      "errata": []
+    },
+    "c002": {
+      "rank": "C",
+      "aspects": {
+        "math": "C"
+      },
+      "errata": []
+    },
+    "c003": {
+      "rank": "D",
+      "aspects": {
+        "math": "D"
+      },
+      "errata": [
+        "e001"
+      ]
+    },
+    "c004": {
+      "rank": "C",
+      "aspects": {
+        "math": "C",
+        "asymptotic": "C"
+      },
+      "errata": []
+    }
+  },
+  "full_paper_coverage": false
+}

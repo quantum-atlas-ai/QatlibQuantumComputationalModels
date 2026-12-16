@@ -1,0 +1,24 @@
+{
+  "CycleMix07": {
+    "arxiv_id": "0708.2096",
+    "authors": [
+      "William Adamczak",
+      "Kevin Andrew",
+      "Leon Bergen",
+      "Dillon Ethier",
+      "Peter Hernberg",
+      "Jennifer Lin",
+      "Christino Tamon"
+    ],
+    "cited_by": [],
+    "claims": 4,
+    "file": "metadata/papers/CycleMix07.json",
+    "modules": [
+      "QatlibQuantumComputationalModels.Papers.CycleMix07.MainResults.FourCycle"
+    ],
+    "supplemental_results": 1,
+    "theorems": 7,
+    "title": "Non-uniform mixing of quantum walk on cycles",
+    "year": "2007"
+  }
+}

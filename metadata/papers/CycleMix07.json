@@ -1,0 +1,204 @@
+{
+  "id": "CycleMix07",
+  "cite_key": "CycleMix07",
+  "title": "Non-uniform mixing of quantum walk on cycles",
+  "authors": [
+    "William Adamczak",
+    "Kevin Andrew",
+    "Leon Bergen",
+    "Dillon Ethier",
+    "Peter Hernberg",
+    "Jennifer Lin",
+    "Christino Tamon"
+  ],
+  "year": "2007",
+  "arxiv_id": "0708.2096",
+  "source": {
+    "kind": "paper",
+    "url": "https://arxiv.org/pdf/0708.2096v1",
+    "version": "v1",
+    "sha256": "52b53bf83df8ed8eb3210526979e0ad76a219c6e0037b3d19286adc001cb1038"
+  },
+  "relations": [],
+  "supplemental_results": [
+    {
+      "id": "s001",
+      "aspects": [
+        "math"
+      ],
+      "statement": "Dividing the page 4 distance by two gives exactly 1/4 for C₄.",
+      "scope": "Four vertices only. No general bound is inferred."
+    }
+  ],
+  "summary": "The paper studies instantaneous and average mixing on cycles. On the four-cycle the spectral average has entries 3/8 and 1/8 in alternation. The distance convention on page 4 changes the conclusion of Theorem 12.",
+  "claims": [
+    {
+      "id": "c001",
+      "locator": "PDF pp. 7–8, Theorem 7",
+      "statement": "Instantaneous uniform mixing is impossible for cycles of order 2^u with u ≥ 3 or 2^u q with u ≥ 1 and q congruent to 3 modulo 4.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c002",
+      "locator": "PDF pp. 4 and 10, Eq. (8), Theorem 10 and Corollary 11",
+      "statement": "For an abelian group circulant other than C₂, the long-time average from a vertex is not uniform. This includes cycles.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c003",
+      "locator": "PDF pp. 4 and 10–11, distance definition, Theorem 12 and Eqs. (35)–(36)",
+      "statement": "The average walk distribution on each cycle is at most 1/n from uniform in the stated sum of absolute deviations.",
+      "aspects": [
+        "math"
+      ]
+    },
+    {
+      "id": "c004",
+      "locator": "PDF pp. 1–3, abstract and introduction",
+      "statement": "The discrepancy of the average distribution on cycles decays as O(1/n) as the length grows.",
+      "aspects": [
+        "math",
+        "asymptotic"
+      ]
+    }
+  ],
+  "theorem_bindings": [
+    {
+      "fqn": "QatlibQuantumComputationalModels.Papers.CycleMix07.MainResults.initial_split",
+      "claims": [
+        "c002",
+        "c003"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumComputationalModels.Papers.CycleMix07.MainResults.eigencomponents",
+      "claims": [
+        "c002",
+        "c003"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumComputationalModels.Papers.CycleMix07.MainResults.average_entries",
+      "claims": [
+        "c002",
+        "c003"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumComputationalModels.Papers.CycleMix07.MainResults.four_cycle_distance",
+      "claims": [
+        "c002",
+        "c003"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumComputationalModels.Papers.CycleMix07.MainResults.exceeds_printed_bound",
+      "claims": [
+        "c003"
+      ]
+    },
+    {
+      "fqn": "QatlibQuantumComputationalModels.Papers.CycleMix07.MainResults.half_distance_at_threshold",
+      "claims": [],
+      "supplemental": "s001"
+    },
+    {
+      "fqn": "QatlibQuantumComputationalModels.Papers.CycleMix07.MainResults.family_distance_bound",
+      "claims": [
+        "c004"
+      ]
+    }
+  ],
+  "errata": [
+    {
+      "id": "e001",
+      "claims": [
+        "c003"
+      ],
+      "classification": "counterexample",
+      "summary": "The unhalved distance on C₄ is 1/2, exceeding the printed threshold 1/4.",
+      "source": {
+        "locator": "PDF p. 4, total variation definition; pp. 10–11, Theorem 12",
+        "evidence_urls": [
+          "https://arxiv.org/pdf/0708.2096v1"
+        ]
+      },
+      "assessment": {
+        "status": "confirmed",
+        "basis": "Label the square 00, 01, 11, 10 cyclically. The vertex delta splits into eigencomponents for 2, 0 and −2. Applying the paper’s spectral averaging identity (8) gives (3/8,1/8,3/8,1/8), hence four absolute deviations of 1/8. With the conventional factor of one half the bound holds with equality for this example. Neither the asymptotic rate nor the general half-distance bound is refuted by one size."
+      },
+      "lean_evidence": [
+        {
+          "fqn": "QatlibQuantumComputationalModels.Papers.CycleMix07.MainResults.exceeds_printed_bound",
+          "file": "QatlibQuantumComputationalModels/Papers/CycleMix07/MainResults/FourCycle.lean"
+        },
+        {
+          "fqn": "QatlibQuantumComputationalModels.Papers.CycleMix07.MainResults.half_distance_at_threshold",
+          "file": "QatlibQuantumComputationalModels/Papers/CycleMix07/MainResults/FourCycle.lean"
+        }
+      ]
+    }
+  ],
+  "coverage_claims": {
+    "math": {
+      "rank": "C",
+      "target": "Instantaneous and average mixing on cycles and abelian circulants.",
+      "boundary": "Exact four-cycle spectral calculation using the time-average identity (8). The general mixing theorems and the limit calculation are outside the proof.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumComputationalModels.Papers.CycleMix07.MainResults.average_entries",
+          "coverage": "restricted",
+          "note": "Eqs. (8) and (35) at n = 4. The exact average differs from uniform. Deriving the time-average identity itself and the general circulant claim remain open."
+        },
+        {
+          "fqn": "QatlibQuantumComputationalModels.Papers.CycleMix07.MainResults.eigencomponents",
+          "coverage": "restricted",
+          "note": "Eqs. (8) and (35) at n = 4. The exact average differs from uniform. Deriving the time-average identity itself and the general circulant claim remain open."
+        },
+        {
+          "fqn": "QatlibQuantumComputationalModels.Papers.CycleMix07.MainResults.family_distance_bound",
+          "coverage": "restricted",
+          "note": "The 4/n estimate assumes the deviation profile with at most two exceptional vertices. The spectral derivation of the profile for general n remains open."
+        },
+        {
+          "fqn": "QatlibQuantumComputationalModels.Papers.CycleMix07.MainResults.four_cycle_distance",
+          "coverage": "restricted",
+          "note": "Eqs. (8) and (35) at n = 4. The exact average differs from uniform. Deriving the time-average identity itself and the general circulant claim remain open."
+        },
+        {
+          "fqn": "QatlibQuantumComputationalModels.Papers.CycleMix07.MainResults.initial_split",
+          "coverage": "restricted",
+          "note": "Eqs. (8) and (35) at n = 4. The exact average differs from uniform. Deriving the time-average identity itself and the general circulant claim remain open."
+        }
+      ]
+    },
+    "asymptotic": {
+      "rank": "C",
+      "target": "O(1/n) discrepancy on cycles.",
+      "boundary": "The 4/n upper bound is proved under the two-level deviation profile. Its general spectral derivation remains open.",
+      "covered_by": [
+        {
+          "fqn": "QatlibQuantumComputationalModels.Papers.CycleMix07.MainResults.family_distance_bound",
+          "coverage": "restricted",
+          "note": "The 4/n estimate assumes the deviation profile with at most two exceptional vertices. The spectral derivation of the profile for general n remains open."
+        }
+      ]
+    },
+    "circuit": {
+      "rank": "not_applicable",
+      "reason": "The paper treats adjacency-generated continuous time evolution without gate synthesis."
+    },
+    "resource": {
+      "rank": "not_applicable",
+      "reason": "The paper does not assert a gate, query, or memory bound."
+    }
+  },
+  "coverage_review": {
+    "status": "reviewed",
+    "library_commit": "af0a91ec0fa00468b3895ed8056bcf907afc9127"
+  }
+}
