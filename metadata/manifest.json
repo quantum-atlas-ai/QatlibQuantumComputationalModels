@@ -1,0 +1,17 @@
+{
+  "schema_version": 4,
+  "libraries": [
+    {
+      "repository": "quantum-atlas-ai/QatlibQuantumComputationalModels",
+      "namespace": "QatlibQuantumComputationalModels",
+      "commit": "7fb8e95cea2a11ee2c902afc9cd68db181143f72",
+      "lean_toolchain": "leanprover/lean4:v4.35.0"
+    },
+    {
+      "repository": "quantum-atlas-ai/qatlib",
+      "namespace": "Qatlib",
+      "commit": "5f72bfa81db6e7b64c60b39397577722c660e150",
+      "lean_toolchain": "leanprover/lean4:v4.35.0"
+    }
+  ]
+}
