@@ -1,0 +1,35 @@
+{
+  "namespace": "QatlibQuantumComputationalModels",
+  "candidate_count": 309,
+  "final_audit_batch": 40,
+  "groups": [
+    {
+      "id": "D04",
+      "name": "离散与连续时间量子游走动力学",
+      "count": 103,
+      "first_batch": 1,
+      "last_batch": 13
+    },
+    {
+      "id": "D05",
+      "name": "随机线路取样与计算优势",
+      "count": 103,
+      "first_batch": 14,
+      "last_batch": 26
+    },
+    {
+      "id": "D06",
+      "name": "线性光学取样与玻色取样",
+      "count": 103,
+      "first_batch": 27,
+      "last_batch": 39
+    }
+  ],
+  "sha256": "72632a4c00b15caa234fad95c27a1ea464a18c218a0bcc8b93dc2948fc55dc77",
+  "origin": {
+    "retrieved": "2026-12-01",
+    "source": "tracking-10000.csv",
+    "sha256": "ddbfc233346fe82935da6775695aec07377a7887bad9dc24d2e5b99a69eb8baf"
+  },
+  "assignment_date": "2026-12-16"
+}

@@ -1,0 +1,310 @@
+batch,field,ordinal,topic,arxiv,qatlas_id,doi,title,url,status
+1,D04,1,D04,2007.00940,qa_01m0qv9r4r4k4c9xwf52yg8mqj,,A crossover between open quantum random walks to quantum walks,https://arxiv.org/abs/2007.00940,pending_review
+1,D04,2,D04,1307.3384,qa_01m0qv2n6eptz7dg90mdyg0yfm,10.1166/jctn.2013.3097,From Discrete Time Quantum Walk to Continuous Time Quantum Walk in Limit Distribution,https://arxiv.org/abs/1307.3384,pending_review
+1,D04,3,D04,2509.09221,qa_01m0qvk3rvhd15yg5jfng7m91b,,A hybrid quantum walk model unifying discrete and continuous quantum walks,https://arxiv.org/abs/2509.09221,pending_review
+1,D04,4,D04,quant-ph/0203120,qa_01m0qttm2b0wdz4a5610avmdqq,10.1103/physreva.67.042316,Experimental Implementation of the Quantum Random-Walk Algorithm,https://arxiv.org/abs/quant-ph/0203120,pending_review
+1,D04,5,D04,1502.01680,qa_01m0qv3ym42z1fkdf5g3sqnffg,,From open quantum walks to unitary quantum walks,https://arxiv.org/abs/1502.01680,pending_review
+1,D04,6,D04,2510.03836,qa_01m0qvkak6g45nkp22mv6dpfhc,,From Qubits to Rhythm: Exploring Quantum Random Walks in Rhythmspaces,https://arxiv.org/abs/2510.03836,pending_review
+1,D04,7,D04,2407.20888,qa_01m0qvgfz9f4zpq0pkj16gf021,10.1007/s11128-024-04616-2,Non-Markovianity in Discrete-Time Open Quantum Random Walk on Arbitrary Graphs,https://arxiv.org/abs/2407.20888,pending_review
+1,D04,8,D04,1010.5295,qa_01m0qv0khv9mef4dmbq6q07e1c,,Quantum Random Walks of Waves,https://arxiv.org/abs/1010.5295,pending_review
+2,D04,9,D04,2305.02106,qa_01m0qveemff3yhqd3y5rz8920q,10.1007/s11128-023-04150-7,Experimental quantum state transfer of an arbitrary single-qubit state on a cycle with four vertices using a coined quantum random walk,https://arxiv.org/abs/2305.02106,pending_review
+2,D04,10,D04,0901.4237,qa_01m0qtzk9jekyefrs90gx670qz,10.1103/physreva.79.052317,Group Velocity of Discrete-Time Quantum Walks,https://arxiv.org/abs/0901.4237,pending_review
+2,D04,11,D04,1206.2999,qa_01m0qv1t501vb0qwtxwm4jwe1m,10.1103/physreva.86.022334,Non-interacting multi-particle quantum random walks applied to the graph isomorphism problem for strongly regular graphs,https://arxiv.org/abs/1206.2999,pending_review
+2,D04,12,D04,2408.08244,qa_01m0qvgq304q5kh22b8fpygzzh,10.1103/physreva.110.042417,Searching Weighted Barbell Graphs with Laplacian and Adjacency Quantum Walks,https://arxiv.org/abs/2408.08244,pending_review
+2,D04,13,D04,1610.08421,qa_01m0qv5cwwzfaf6q9tsjh0qppc,,Indistinguishable quantum walks on graphs relative to a bipartite quantum walker,https://arxiv.org/abs/1610.08421,pending_review
+2,D04,14,D04,2103.06463,qa_01m0qvarhk6mcnmepp10aza76m,,Quantum Walks can Unitarily Represent Random Walks on Finite Graphs,https://arxiv.org/abs/2103.06463,pending_review
+2,D04,15,D04,0705.2531,qa_01m0qtyp18crc9542r635emhnn,10.1088/1751-8113/41/7/075303,Classical approach to the graph isomorphism problem using quantum walks,https://arxiv.org/abs/0705.2531,pending_review
+2,D04,16,D04,1812.05158,qa_01m0qv7g6fxeb2xwmhc31y3kzm,10.1209/0295-5075/128/20007,Interference-induced localization in quantum random walk on clean cyclic graph,https://arxiv.org/abs/1812.05158,pending_review
+3,D04,17,D04,2512.18271,qa_01m0qvkmyhccj7193enhn2xdan,10.1142/s0217732326500860,Quantum hash function using discrete-time quantum walk on Hanoi network,https://arxiv.org/abs/2512.18271,pending_review
+3,D04,18,D04,2406.10699,qa_01m0qvgaknengcy71gxf3hvamt,,Quantum Random Walks and Quantum Oscillator in an Infinite-Dimensional Phase Space,https://arxiv.org/abs/2406.10699,pending_review
+3,D04,19,D04,1207.4535,qa_01m0qv1vsz6rakarp8rf9d1yzh,10.1166/jctn.2013.3105,Comparing algorithms for graph isomorphism using discrete- and continuous-time quantum random walks,https://arxiv.org/abs/1207.4535,pending_review
+3,D04,20,D04,2305.15319,qa_01m0qvee81smpwkqwaspawv9dw,10.1038/s41598-024-78986-z,Proposal of a quantum version of active particles via a nonunitary quantum walk,https://arxiv.org/abs/2305.15319,pending_review
+3,D04,21,D04,0901.3946,qa_01m0qtzjsajxbv1scdg56csd8v,,Quantum Walk-based Generation of Entanglement Between Two Walkers,https://arxiv.org/abs/0901.3946,pending_review
+3,D04,22,D04,1601.02882,qa_01m0qv4mvvakwsqmw4ystr817d,,On Hidden States in Quantum Random Walks,https://arxiv.org/abs/1601.02882,pending_review
+3,D04,23,D04,2012.03029,qa_01m0qvab45zqypfc8bxzvms5t1,,Generalized quantum teleportation of shared quantum secret with quantum walks,https://arxiv.org/abs/2012.03029,pending_review
+3,D04,24,D04,2304.01572,qa_01m0qve8gtkag9akex172wbwsk,10.1016/j.physa.2024.129823,"Quantum walks as thermalizations, with application to fullerene graphs",https://arxiv.org/abs/2304.01572,pending_review
+4,D04,25,D04,1310.8161,qa_01m0qv2wjq63xvfqnhqx8811ch,10.1038/srep19864,Quantum random walks on congested lattices,https://arxiv.org/abs/1310.8161,pending_review
+4,D04,26,D04,2212.05452,qa_01m0qvdnw3phs80mwgmkrnadhq,10.1103/physreva.109.052402,Optimization for the propagation of a multiparticle quantum walk in a one-dimensional lattice,https://arxiv.org/abs/2212.05452,pending_review
+4,D04,27,D04,quant-ph/0611129,qa_01m0qty9gda23ha1qs14x6m93w,10.1088/1751-8113/40/45/016,Continuous-Time Quantum Random Walks Require Discrete Space,https://arxiv.org/abs/quant-ph/0611129,pending_review
+4,D04,28,D04,1402.3253,qa_01m0qv3499mgqxbrzbkpm35aeg,10.1007/s10955-012-0491-0,Open Quantum Random Walks,https://arxiv.org/abs/1402.3253,pending_review
+4,D04,29,D04,2308.13741,qa_01m0qvesf254c8aa0p9fnytfq7,,"A method of approximation of discrete Schr\""odinger equation with the normalized Laplacian by discrete-time quantum walk on graphs",https://arxiv.org/abs/2308.13741,pending_review
+4,D04,30,D04,2402.07809,qa_01m0qvfs42kxzwfqyd1t5g7qgk,,"Quantum walks, the discrete wave equation and Chebyshev polynomials",https://arxiv.org/abs/2402.07809,pending_review
+4,D04,31,D04,1909.08527,qa_01m0qv8g8f9dpvccy2a4vz5vgw,,Diverse tunable dynamics of two quantum random walkers,https://arxiv.org/abs/1909.08527,pending_review
+4,D04,32,D04,2401.00699,qa_01m0qvfkm24ddfevkp2db96bf8,10.1007/s11128-024-04415-9,Quantum walk on simplicial complexes for simplicial community detection,https://arxiv.org/abs/2401.00699,pending_review
+5,D04,33,D04,0708.2096,qa_01m0qtytagjx9pmpebw9q0y8gr,,Non-uniform mixing of quantum walk on cycles,https://arxiv.org/abs/0708.2096,pending_review
+5,D04,34,D04,1405.7345,qa_01m0qv3b38myxtjxpcqswkqyb5,10.1016/j.rinp.2014.10.001,Quantum state revivals in quantum walks on cycles,https://arxiv.org/abs/1405.7345,pending_review
+5,D04,35,D04,2511.21608,qa_01m0qvkfgp8ypag5zwsaqf2j4b,,Lazy Quantum Walks with Native Multiqubit Gates,https://arxiv.org/abs/2511.21608,pending_review
+5,D04,36,D04,2311.00409,qa_01m0qvfa27q9w1aq5aq8pf6qq7,,Polyander visualization of quantum walks,https://arxiv.org/abs/2311.00409,pending_review
+5,D04,37,D04,1412.7338,qa_01m0qv3snq5w225t0pqv29j222,,Asymptotic analysis of the one-dimensional quantum walks by the Tsallis and R\'enyi entropies,https://arxiv.org/abs/1412.7338,pending_review
+5,D04,38,D04,2505.17596,qa_01m0qvj5wwt19bpyjs3qh8panp,10.1103/x6h2-4rbp,Improving quantum walk metrology with split-step quantum walk,https://arxiv.org/abs/2505.17596,pending_review
+5,D04,39,D04,0710.5813,qa_01m0qtyx9c8aqt46j8wj777c66,,Study of continuous-time quantum walks on quotient graphs via quantum probability theory,https://arxiv.org/abs/0710.5813,pending_review
+5,D04,40,D04,1911.01389,qa_01m0qv8q4bebnhmk8bgd6p3kdz,,Quantum Walks in Periodic and Quasiperiodic Fibonacci Fibers,https://arxiv.org/abs/1911.01389,pending_review
+6,D04,41,D04,2002.08070,qa_01m0qv93eaqcgmgk81nmrg3zhh,10.1103/physreva.102.012207,Complete classification of trapping coins for quantum walks on the 2D square lattice,https://arxiv.org/abs/2002.08070,pending_review
+6,D04,42,D04,2511.08293,qa_01m0qvkf11qqtrxee2mvgt03sj,,Quantum-driven sampling of the quasi-uniform distribution via quantum walks,https://arxiv.org/abs/2511.08293,pending_review
+6,D04,43,D04,1002.3003,qa_01m0qv06fg292az3xm8rghwwjv,10.1103/physreva.81.052313,Two-particle quantum walks applied to the graph isomorphism problem,https://arxiv.org/abs/1002.3003,pending_review
+6,D04,44,D04,2009.03618,qa_01m0qv9z8grsz398cw44zje0q9,10.26421/qic21.5-6-4,An HHL-Based Algorithm for Computing Hitting Probabilities of Quantum Random Walks,https://arxiv.org/abs/2009.03618,pending_review
+6,D04,45,D04,0902.3600,qa_01m0qtzmjpen98yy7c59k6134g,10.1088/1367-2630/11/4/043027,Recurrence of biased quantum walks on a line,https://arxiv.org/abs/0902.3600,pending_review
+6,D04,46,D04,1905.05887,qa_01m0qv81pcsyf686xbkak72sxt,10.1103/physreva.100.042303,Search by Lackadaisical Quantum Walk with Nonhomogeneous Weights,https://arxiv.org/abs/1905.05887,pending_review
+6,D04,47,D04,1903.07192,qa_01m0qv7rc1n2bw2wtbf4wrjxj5,10.26421/qic21.1-2-2,A limit distribution for a quantum walk driven by a five-diagonal unitary matrix,https://arxiv.org/abs/1903.07192,pending_review
+6,D04,48,D04,2107.02049,qa_01m0qvb8mahba6253s16854h4e,10.1007/s11128-022-03606-6,Faster Search of Clustered Marked States with Lackadaisical Quantum Walks,https://arxiv.org/abs/2107.02049,pending_review
+7,D04,49,D04,0711.1882,qa_01m0qtyyrkbf84egdnnhsbtwfp,10.1103/physreva.77.032326,Optimizing the discrete time quantum walk using a SU(2) coin,https://arxiv.org/abs/0711.1882,pending_review
+7,D04,50,D04,1504.03158,qa_01m0qv41wt1d9hw534wcp31a0w,10.1140/epjqt/s40507-015-0025-1,Quantum Lattice Boltzmann is a quantum walk,https://arxiv.org/abs/1504.03158,pending_review
+7,D04,51,D04,2007.06554,qa_01m0qv9rjbm6asfdttvnyeksdc,,Two-Dimensional Quantum Walk of Correlated Photons,https://arxiv.org/abs/2007.06554,pending_review
+7,D04,52,D04,2103.10575,qa_01m0qvasdcs5r12pqty5ec6p7p,10.1063/5.0051324,The localization of quantum random walks on sierpinski gaskets,https://arxiv.org/abs/2103.10575,pending_review
+7,D04,53,D04,0903.3465,qa_01m0qtzpes10jbqhhjf204n6w8,,Efficient Circuits for Quantum Walks,https://arxiv.org/abs/0903.3465,pending_review
+7,D04,54,D04,1601.04691,qa_01m0qv4nexrfv975anhwtcfr51,,Efficient Computation of Decoherent Quantum Walks through Eigenvalue Perturbation,https://arxiv.org/abs/1601.04691,pending_review
+7,D04,55,D04,2105.14788,qa_01m0qvb0f8wdxwrg3xrptj1azs,,Hash function based on controlled alternate quantum walks with memory,https://arxiv.org/abs/2105.14788,pending_review
+7,D04,56,D04,2507.23524,qa_01m0qvjkt38dhrrq8aadk9q78m,,Classification of coined quantum walks on the line and comparison to correlated classical random walks,https://arxiv.org/abs/2507.23524,pending_review
+8,D04,57,D04,1812.06676,qa_01m0qv7h210b06kvsj7bcy2s81,10.1209/0295-5075/124/60001,Continuous-time quantum walks on dynamical percolation graphs,https://arxiv.org/abs/1812.06676,pending_review
+8,D04,58,D04,2312.15693,qa_01m0qvff8teb8emgx50z5t2sf2,10.1088/1572-9494/ad7fd5,Quantum walks advantage on the dihedral group for uniform sampling problem,https://arxiv.org/abs/2312.15693,pending_review
+8,D04,59,D04,0705.1991,qa_01m0qtyphft6np8gnqtnk8ytmc,10.1103/physrevlett.100.020501,Recurrence and Pólya number of quantum walks,https://arxiv.org/abs/0705.1991,pending_review
+8,D04,60,D04,1902.11115,qa_01m0qv7p18f8rmfttz7c6qnpq2,,Zero Transfer in Continuous Time Quantum Walks,https://arxiv.org/abs/1902.11115,pending_review
+8,D04,61,D04,2405.05995,qa_01m0qvg8pn8zjcfgy0xxcctz3k,10.26421/qic24.11-12-1,Absolute zeta functions and periodicity of quantum walks on cycles,https://arxiv.org/abs/2405.05995,pending_review
+8,D04,62,D04,2308.14747,qa_01m0qvesp7ngnzpzrcn1tspqha,,Enhanced quantum transport in chiral quantum walks,https://arxiv.org/abs/2308.14747,pending_review
+8,D04,63,D04,1107.3346,qa_01m0qv13ekgx6vn149ggge1wrd,,Asymptotic distributions of quantum walks on the line with two entangled coins,https://arxiv.org/abs/1107.3346,pending_review
+8,D04,64,D04,2510.27377,qa_01m0qvk81kw65sbr2jydtwmpq7,10.1103/5982-n6c3,Revisiting quantum walk advantages: A mean hitting time perspective,https://arxiv.org/abs/2510.27377,pending_review
+9,D04,65,D04,quant-ph/0206053,qa_01m0qttt2wpcwacmq09wveq5av,,Quantum random walks in one dimension,https://arxiv.org/abs/quant-ph/0206053,pending_review
+9,D04,66,D04,1805.04673,qa_01m0qv6vq4zgqf2twfcse7q97t,10.1088/1751-8121/aad50c,Quantum walk on a toral phase space,https://arxiv.org/abs/1805.04673,pending_review
+9,D04,67,D04,2012.00448,qa_01m0qvabyh6yhegek8ytyc1gj9,10.1103/physreva.103.042219,Floquet engineering of continuous-time quantum walks: towards the simulation of complex and next-to-nearest neighbor couplings,https://arxiv.org/abs/2012.00448,pending_review
+9,D04,68,D04,2503.08151,qa_01m0qvhth23trjzy6fggqqy7qg,10.1007/s11128-025-04898-0,A simple model of quantum walk with a gap in distribution,https://arxiv.org/abs/2503.08151,pending_review
+9,D04,69,D04,1605.07539,qa_01m0qv4zdhnr1pekj8kez9wrgx,10.1088/1367-2630/18/9/093025,Creating cat states in one-dimensional quantum walks using delocalized initial states,https://arxiv.org/abs/1605.07539,pending_review
+9,D04,70,D04,2002.02537,qa_01m0qv93anyh44vffpengny9kd,10.1038/s41467-020-17519-4,Quantum walks and Dirac cellular automata on a programmable trapped-ion quantum computer,https://arxiv.org/abs/2002.02537,pending_review
+9,D04,71,D04,quant-ph/0402187,qa_01m0qtw290jgcq4827v62rt42p,10.1088/0305-4470/37/8/l02,"Pseudo Memory Effects, Majorization and Entropy in Quantum Random Walks",https://arxiv.org/abs/quant-ph/0402187,pending_review
+9,D04,72,D04,2005.13104,qa_01m0qv9fxbaft4b01kqpxmd8y5,10.1103/physrevresearch.2.023378,Discrete-time quantum walk on complex networks for community detection,https://arxiv.org/abs/2005.13104,pending_review
+10,D04,73,D04,2211.02037,qa_01m0qvdfy61f1qbz06b5wvajjj,,Average Mixing in Quantum Walks of Reversible Markov Chains,https://arxiv.org/abs/2211.02037,pending_review
+10,D04,74,D04,1803.02231,qa_01m0qv6qzsbwpfh7shhh8h1zpx,10.1088/1367-2630/aad899,Controlling quantum random walk with a step-dependent coin,https://arxiv.org/abs/1803.02231,pending_review
+10,D04,75,D04,0901.2244,qa_01m0qtzk1khwqx64m8r77p777d,,Matrix valued Szego polynomials and quantum random walks,https://arxiv.org/abs/0901.2244,pending_review
+10,D04,76,D04,1810.02754,qa_01m0qv7c1w0g9r38jdy72mkd48,10.1088/2399-6528/ab1c6e,"Accelerated quantum walk, two-particle entanglement generation and localization",https://arxiv.org/abs/1810.02754,pending_review
+10,D04,77,D04,2603.24679,qa_01m0qvmcsht1a46hkfsme44h3e,,Multipartite entanglement dynamics in quantum walks,https://arxiv.org/abs/2603.24679,pending_review
+10,D04,78,D04,2011.14533,qa_01m0qva6bscdxgfrs2ggh5k5jh,10.26421/qic22.1-2-4,Unstructured Search by Random and Quantum Walk,https://arxiv.org/abs/2011.14533,pending_review
+10,D04,79,D04,1004.4352,qa_01m0qv09s66z7k9jjemjp1bbw4,10.1088/1751-8113/49/11/115301,Tunneling effects in a one-dimensional quantum walk,https://arxiv.org/abs/1004.4352,pending_review
+10,D04,80,D04,2003.00440,qa_01m0qv988kn9scftkxfrdz54r0,,Randomizing Quantum Walk,https://arxiv.org/abs/2003.00440,pending_review
+11,D04,81,D04,0810.1556,qa_01m0qtzeb6yyxafjak48jqrnkf,10.1103/physreva.78.052309,Generic quantum walk using a coin-embedded shift operator,https://arxiv.org/abs/0810.1556,pending_review
+11,D04,82,D04,1012.2405,qa_01m0qv0qkxgenmv8ajggpc1x64,10.1103/physreva.83.052315,Quantum walks on complex networks with connection instabilities and community structure,https://arxiv.org/abs/1012.2405,pending_review
+11,D04,83,D04,2505.15198,qa_01m0qvj542vjtzckf636jy50gk,,Hybrid Quantum Walks Dynamics and Construction of a Quantum Cryptographic Primitive,https://arxiv.org/abs/2505.15198,pending_review
+11,D04,84,D04,2404.15407,qa_01m0qvg0v7bdpdvy9mn8nzdx9f,10.22331/q-2026-06-15-2138,Quantum Walks on Simplicial Complexes and Harmonic Homology: Application to Topological Data Analysis with Superpolynomial Speedups,https://arxiv.org/abs/2404.15407,pending_review
+11,D04,85,D04,1511.01269,qa_01m0qv4hpp67pz3f79vsh4eff4,10.1038/srep13495,Quantum walk coherences on a dynamical percolation graph,https://arxiv.org/abs/1511.01269,pending_review
+11,D04,86,D04,2403.06665,qa_01m0qvfwjp2nac8f53j728fvej,10.1103/r7yp-1vz4,Experimental realization of universal quantum gates and six-qubit entangled state using photonic quantum walk,https://arxiv.org/abs/2403.06665,pending_review
+11,D04,87,D04,0805.1322,qa_01m0qtz7nyxf0pjwa440nme6kv,10.1103/physreva.78.032306,Recurrence properties of unbiased coined quantum walks on infinite $d$-dimensional lattices,https://arxiv.org/abs/0805.1322,pending_review
+11,D04,88,D04,1006.1283,qa_01m0qv0dbmqg9sx3zfx282yyhe,10.1088/1367-2630/12/12/123018,Coined quantum walks on percolation graphs,https://arxiv.org/abs/1006.1283,pending_review
+12,D04,89,D04,2509.26243,qa_01m0qvk3qw82yycyqwh9nc948y,10.3842/sigma.2026.063,Symmetric quantum walks on Hamming graphs and their limit distributions,https://arxiv.org/abs/2509.26243,pending_review
+12,D04,90,D04,2412.04325,qa_01m0qvhaxnxtxykd68efe2zyxq,10.1103/pp6q-n7mx,Clustering-induced localization of quantum walks on networks,https://arxiv.org/abs/2412.04325,pending_review
+12,D04,91,D04,1711.06217,qa_01m0qv6cdmvcdw1kkjteyw385f,,Quantum interference and coherence in one-dimensional disordered and localized quantum walk,https://arxiv.org/abs/1711.06217,pending_review
+12,D04,92,D04,2406.18768,qa_01m0qvgb81p4pt0xapz0gmqm77,,Dynamical localization in 2D topological quantum random walks,https://arxiv.org/abs/2406.18768,pending_review
+12,D04,93,D04,0711.1694,qa_01m0qtyy0ah3dx9r70sapfz104,,Symmetry in quantum walks,https://arxiv.org/abs/0711.1694,pending_review
+12,D04,94,D04,1905.09270,qa_01m0qv82sddd0xx6erf9f01r1c,10.1103/physreva.100.042110,"Nonlocality, quantum correlations, and violations of classical realism in the dynamics of two noninteracting quantum walkers",https://arxiv.org/abs/1905.09270,pending_review
+12,D04,95,D04,2208.13186,qa_01m0qvd2f2qvdjvv5eje8wbgn6,,Large-scale full-programmable quantum walk and its applications,https://arxiv.org/abs/2208.13186,pending_review
+12,D04,96,D04,2403.13576,qa_01m0qvfxaeq1gqv5my7zzrbgab,10.1007/s11128-024-04455-1,Phase transition of a continuous-time quantum walk on the half line,https://arxiv.org/abs/2403.13576,pending_review
+13,D04,97,D04,1804.06994,qa_01m0qv6sqsyzf3qewb4s1c4bgh,,Exploring Topological Phase Transition via Quantum Walk in Coherent State Space,https://arxiv.org/abs/1804.06994,pending_review
+13,D04,98,D04,2509.00386,qa_01m0qvk0eswtt6zpzkctp1p3g2,10.1103/cbd2-635q,"Continuous-time quantum walk-based ans\""atze on neutral atom hardware",https://arxiv.org/abs/2509.00386,pending_review
+13,D04,99,D04,0910.4811,qa_01m0qv01nff0k1r3pwdf3er3z8,10.1103/physreva.81.012314,Dirac equation with ultraviolet cutoff and quantum walk,https://arxiv.org/abs/0910.4811,pending_review
+13,D04,100,D04,1501.01816,qa_01m0qv3wm48f9r7vdykgfz9zbw,10.1007/s10773-015-2514-5,Quantum walks on two kinds of two-dimensional models,https://arxiv.org/abs/1501.01816,pending_review
+13,D04,101,D04,2003.08637,qa_01m0qv97phm1qy89yhxc2vn5m5,10.1103/physreva.102.012203,Second-order topological insulator in a coinless discrete-time quantum walk,https://arxiv.org/abs/2003.08637,pending_review
+13,D04,102,D04,2602.14880,qa_01m0qvm28fxbjzywh19c7cnpmt,,Infinite reduction in absorbing time in quantum walks over classical ones,https://arxiv.org/abs/2602.14880,pending_review
+13,D04,103,D04,1709.06414,qa_01m0qv67zjk45dx2wpknsv9my9,10.1088/1742-5468/aab050,Renormalization of Discrete-Time Quantum Walks with non-Grover Coins,https://arxiv.org/abs/1709.06414,pending_review
+14,D05,1,D05,2501.16035,qa_01m0qvhhsx9yybdb3b8azcajya,,How to Design a Classically Difficult Random Quantum Circuit for Quantum Computational Advantage Experiments,https://arxiv.org/abs/2501.16035,pending_review
+14,D05,2,D05,1810.04681,qa_01m0qv7cccgh3n12bh4n9e66rr,,Efficient unitary paths and quantum computational supremacy: A proof of average-case hardness of Random Circuit Sampling,https://arxiv.org/abs/1810.04681,pending_review
+14,D05,3,D05,2109.03494,qa_01m0qvbhr7jgwpvx00g5g7dhq4,,Quantum Computational Advantage via 60-Qubit 24-Cycle Random Circuit Sampling,https://arxiv.org/abs/2109.03494,pending_review
+14,D05,4,D05,0910.0913,qa_01m0qv00vqgxjx5z7hmcw74k4e,10.1103/physrevlett.104.250501,Convergence rates for arbitrary statistical moments of random quantum circuits,https://arxiv.org/abs/0910.0913,pending_review
+14,D05,5,D05,1611.00510,qa_01m0qv5fb214wdyb2v4a5nk90s,10.1103/physreva.94.062336,Ancilla-driven instantaneous quantum polynomial time circuit for quantum supremacy,https://arxiv.org/abs/1611.00510,pending_review
+14,D05,6,D05,2011.02621,qa_01m0qva5yvah8zbaqagzwhsj62,10.1103/physrevlett.126.070502,Verifying Random Quantum Circuits with Arbitrary Geometry Using Tensor Network States Algorithm,https://arxiv.org/abs/2011.02621,pending_review
+14,D05,7,D05,2406.18889,qa_01m0qvgcgj3hvzpf7zwavqgfmj,,Leapfrogging Sycamore: Harnessing 1432 GPUs for 7$\times$ Faster Quantum Random Circuit Sampling,https://arxiv.org/abs/2406.18889,pending_review
+14,D05,8,D05,1805.05224,qa_01m0qv6x4ccsnbmeajqvn6mxnh,10.22331/q-2020-05-11-264,How many qubits are needed for quantum computational supremacy?,https://arxiv.org/abs/1805.05224,pending_review
+15,D05,9,D05,2501.13433,qa_01m0qvhhncxdvmc64b152v2vsp,10.1103/rflv-gc66,Quantum computational advantage of noisy boson sampling with partially distinguishable photons,https://arxiv.org/abs/2501.13433,pending_review
+15,D05,10,D05,0808.3758,qa_01m0qtzbh4fr9vd224egemfvfj,10.1103/physreva.78.052332,Parameters of Pseudo-Random Quantum Circuits,https://arxiv.org/abs/0808.3758,pending_review
+15,D05,11,D05,1910.12085,qa_01m0qv8mtke25rye89z0e2t23s,,On the Classical Hardness of Spoofing Linear Cross-Entropy Benchmarking,https://arxiv.org/abs/1910.12085,pending_review
+15,D05,12,D05,2502.09015,qa_01m0qvhn0jpv0406zrbfc2st7v,10.1016/j.chip.2025.100127,Generalized Cross-Entropy Benchmarking for Random Circuits with Ergodicity,https://arxiv.org/abs/2502.09015,pending_review
+15,D05,13,D05,2012.05259,qa_01m0qvacvm4jm8w8hxhcexn0q1,10.1103/physreva.104.022417,Improved spectral gaps for random quantum circuits: large local dimensions and all-to-all interactions,https://arxiv.org/abs/2012.05259,pending_review
+15,D05,14,D05,1208.0692,qa_01m0qv1z8zm9vwjsd70wxkhr86,10.1007/s00220-016-2706-8,Local random quantum circuits are approximate polynomial-designs,https://arxiv.org/abs/1208.0692,pending_review
+15,D05,15,D05,2005.02464,qa_01m0qv9f7qsqyypt1cjp8mdmgs,10.1038/s41534-023-00703-x,Boundaries of quantum supremacy via random circuit sampling,https://arxiv.org/abs/2005.02464,pending_review
+15,D05,16,D05,0802.1919,qa_01m0qtz22z96tqffkgg50z00tz,10.1007/s00220-009-0873-6,Random Quantum Circuits are Approximate 2-designs,https://arxiv.org/abs/0802.1919,pending_review
+16,D05,17,D05,1901.05003,qa_01m0qv7k7rarbah003jqsbbgxs,10.1103/physrevlett.124.080502,Quantum Teleportation-Inspired Algorithm for Sampling Large Random Quantum Circuits,https://arxiv.org/abs/1901.05003,pending_review
+16,D05,18,D05,2505.10820,qa_01m0qvj7cxcr9cqhj2vne26db4,,Large-Scale Quantum Device Benchmarking via LXEB with Particle-Number-Conserving Random Quantum Circuits,https://arxiv.org/abs/2505.10820,pending_review
+16,D05,19,D05,2305.12078,qa_01m0qvebmhmz88j2djb00s3f20,10.1088/2516-1075/acf2d3,Cutoff phenomenon and entropic uncertainty for random quantum circuits,https://arxiv.org/abs/2305.12078,pending_review
+16,D05,20,D05,1905.12053,qa_01m0qv81yde8m404thr93ywjzp,,Unitary designs from statistical mechanics in random quantum circuits,https://arxiv.org/abs/1905.12053,pending_review
+16,D05,21,D05,2403.14607,qa_01m0qvfxk3wf44h8k3pjsdqh8t,10.1137/1.9781611978322.30,Polynomial-Time Classical Simulation of Noisy IQP Circuits with Constant Depth,https://arxiv.org/abs/2403.14607,pending_review
+16,D05,22,D05,quant-ph/0410087,qa_01m0qtwkmgnb4zqdyr8qgc6xcn,10.1126/science.1090790,Random Quantum Circuits and Pseudo-Random Operators: Theory and Applications,https://arxiv.org/abs/quant-ph/0410087,pending_review
+16,D05,23,D05,1812.08219,qa_01m0qv7gxcctgjqd6mmypq6h7d,,Operator growth in random quantum circuits with symmetry,https://arxiv.org/abs/1812.08219,pending_review
+16,D05,24,D05,2212.08609,qa_01m0qvdmeg69zdbm75zhs21zpc,10.1103/physreva.111.012422,Classically Simulating Quantum Supremacy IQP Circuits through a Random Graph Approach,https://arxiv.org/abs/2212.08609,pending_review
+17,D05,25,D05,2412.11924,qa_01m0qvhbbrr9gy723ch3n65xjc,,Establishing a New Benchmark in Quantum Computational Advantage with 105-qubit Zuchongzhi 3.0 Processor,https://arxiv.org/abs/2412.11924,pending_review
+17,D05,26,D05,1803.04402,qa_01m0qv6qp6fwhsf15z8zhjrcay,10.1038/s41567-018-0318-2,Quantum Supremacy and the Complexity of Random Circuit Sampling,https://arxiv.org/abs/1803.04402,pending_review
+17,D05,27,D05,quant-ph/0503210,qa_01m0qtwvbt00bdd37bp1fjjgap,10.1103/physreva.72.060302,Convergence Conditions for Random Quantum Circuits,https://arxiv.org/abs/quant-ph/0503210,pending_review
+17,D05,28,D05,1307.0632,qa_01m0qv2nyyr4792c303apxwnff,10.1007/s00220-015-2470-1,Decoupling with random quantum circuits,https://arxiv.org/abs/1307.0632,pending_review
+17,D05,29,D05,2404.14639,qa_01m0qvg21q3g3g05542k9kfrcf,10.1109/focs61266.2024.00071,Quantum computational advantage with constant-temperature Gibbs sampling,https://arxiv.org/abs/2404.14639,pending_review
+17,D05,30,D05,2404.19005,qa_01m0qvg2rn6d1atn37gppbnwev,10.1103/prxquantum.6.020338,Fault-tolerant compiling of classically hard IQP circuits on hypercubes,https://arxiv.org/abs/2404.19005,pending_review
+17,D05,31,D05,1809.06957,qa_01m0qv79h66jd7e1wtfc6kprqs,10.1007/s00220-023-04675-z,Approximate unitary $t$-designs by short random quantum circuits using nearest-neighbor and long-range gates,https://arxiv.org/abs/1809.06957,pending_review
+17,D05,32,D05,2511.05267,qa_01m0qvkebc73emyrpe8twardk0,10.1103/jcdk-q3xc,Shallow instantaneous quantum polynomial-time circuits for generative modeling on noisy intermediate-scale quantum hardware,https://arxiv.org/abs/2511.05267,pending_review
+18,D05,33,D05,1911.02220,qa_01m0qv8qmb10vwhve04vk6brjd,,Sampling of globally depolarized random quantum circuit,https://arxiv.org/abs/1911.02220,pending_review
+18,D05,34,D05,2308.13919,qa_01m0qves22t11vywphz966npyh,,Random Projection using Random Quantum Circuits,https://arxiv.org/abs/2308.13919,pending_review
+18,D05,35,D05,2211.13267,qa_01m0qvdfa91zfr064nme1zfpwh,,Race for Quantum Advantage using Random Circuit Sampling,https://arxiv.org/abs/2211.13267,pending_review
+18,D05,36,D05,1506.03323,qa_01m0qv469eh4zzzpsb43y70kap,10.1007/s11128-016-1412-y,Propagation of correlations in Local Random Quantum Circuits,https://arxiv.org/abs/1506.03323,pending_review
+18,D05,37,D05,2203.16571,qa_01m0qvcb402e480h814873gcsb,10.22331/q-2022-09-08-795,Random quantum circuits are approximate unitary $t$-designs in depth $O\left(nt^{5+o(1)}\right)$,https://arxiv.org/abs/2203.16571,pending_review
+18,D05,38,D05,1712.01356,qa_01m0qv6g6nz0vqzfncba1z6mz4,,The Road to Quantum Computational Supremacy,https://arxiv.org/abs/1712.01356,pending_review
+18,D05,39,D05,2106.14734,qa_01m0qvb4b08dnm2hep1zt1fnmx,10.1103/physrevlett.127.180501,Strong quantum computational advantage using a superconducting quantum processor,https://arxiv.org/abs/2106.14734,pending_review
+18,D05,40,D05,2303.16944,qa_01m0qve5ncsrrx34dz7x2qcs78,,On the moments of random quantum circuits and robust quantum complexity,https://arxiv.org/abs/2303.16944,pending_review
+19,D05,41,D05,1303.2832,qa_01m0qv2cpbk2q67w21rs7h3kt7,10.1063/1.4891604,Local random quantum circuits: ensemble CP maps and swap algebras,https://arxiv.org/abs/1303.2832,pending_review
+19,D05,42,D05,2206.05642,qa_01m0qvcr6ntqc260dj5jfc7038,,Average-case hardness of estimating probabilities of random quantum circuits with a linear scaling in the error exponent,https://arxiv.org/abs/2206.05642,pending_review
+19,D05,43,D05,1204.0288,qa_01m0qv1n4q4tj6mwcv4wjm7d3w,10.1103/physreva.86.052324,Ensembles of physical states and random quantum circuits on graphs,https://arxiv.org/abs/1204.0288,pending_review
+19,D05,44,D05,2111.14907,qa_01m0qvbsqcg36v7vjmh01eqcda,,Random quantum circuits transform local noise into global white noise,https://arxiv.org/abs/2111.14907,pending_review
+19,D05,45,D05,2308.07152,qa_01m0qvesxaye7j21ztnjctj5cg,,Instantaneous Quantum Polynomial-Time Sampling and Verifiable Quantum Advantage: Stabilizer Scheme and Classical Security,https://arxiv.org/abs/2308.07152,pending_review
+19,D05,46,D05,1210.6644,qa_01m0qv2289p1c51sy54nttt090,,Scrambling speed of random quantum circuits,https://arxiv.org/abs/1210.6644,pending_review
+19,D05,47,D05,2210.06480,qa_01m0qvdbrse68hw3d56dg64b41,,Field theory approach to eigenstate thermalization in random quantum circuits,https://arxiv.org/abs/2210.06480,pending_review
+19,D05,48,D05,1212.2556,qa_01m0qv2722806r3053yngk1gm3,10.1088/1751-8113/46/30/305301,Local random quantum circuits are approximate polynomial-designs - numerical results,https://arxiv.org/abs/1212.2556,pending_review
+20,D05,49,D05,2012.15825,qa_01m0qvab3c3fd5b0rx6cb7s3xa,10.1103/prxquantum.3.020328,Fermion Sampling: a robust quantum computational advantage scheme using fermionic linear optics and magic input states,https://arxiv.org/abs/2012.15825,pending_review
+20,D05,50,D05,2204.03088,qa_01m0qvcgwvnthfczgxrg4ydrpz,10.3390/e24060823,Effective field theory of random quantum circuits,https://arxiv.org/abs/2204.03088,pending_review
+20,D05,51,D05,1809.07442,qa_01m0qv785jfz60z2qxncfjy1bf,10.1038/nature23458,Quantum Computational Supremacy,https://arxiv.org/abs/1809.07442,pending_review
+20,D05,52,D05,2407.19561,qa_01m0qvgjwg5kfn7mbet0r5n3r9,,Anti-Concentration for the Unitary Haar Measure and Applications to Random Quantum Circuits,https://arxiv.org/abs/2407.19561,pending_review
+20,D05,53,D05,1901.01637,qa_01m0qv7kzv00vwrmj4m0ns48c2,,Fine-grained quantum computational supremacy,https://arxiv.org/abs/1901.01637,pending_review
+20,D05,54,D05,2604.12635,qa_01m0qvmhdrh3a8mydp50zy9fge,,The Impact of Qubit Connectivity on Quantum Advantage in Noisy IQP Circuits,https://arxiv.org/abs/2604.12635,pending_review
+20,D05,55,D05,2604.15258,qa_01m0qvmhg0j4zj5r46rq7devsy,,General framework for anticoncentration and linear cross-entropy benchmarking in photonic quantum advantage experiments,https://arxiv.org/abs/2604.15258,pending_review
+20,D05,56,D05,1805.01858,qa_01m0qv6x8bwayeht0cxgrawg39,10.1088/1367-2630/ab0610,Quantum computational supremacy in the sampling of bosonic random walkers on a one-dimensional lattice,https://arxiv.org/abs/1805.01858,pending_review
+21,D05,57,D05,2501.04776,qa_01m0qvhgvtwgttr67m4p02rmwk,,IQPopt: Fast optimization of instantaneous quantum polynomial circuits in JAX,https://arxiv.org/abs/2501.04776,pending_review
+21,D05,58,D05,2304.11119,qa_01m0qve926gva5zmva1jwwee3a,10.1038/s41586-024-07998-6,Phase transition in Random Circuit Sampling,https://arxiv.org/abs/2304.11119,pending_review
+21,D05,59,D05,2003.13163,qa_01m0qv97n177r81ct01npefb5m,10.22331/q-2020-09-11-318,Efficient classical simulation of noisy random quantum circuits in one dimension,https://arxiv.org/abs/2003.13163,pending_review
+21,D05,60,D05,2102.09999,qa_01m0qvajz3etbqqwa2as3kpfcj,10.1103/physreva.104.012602,The principle of majorization: application to random quantum circuits,https://arxiv.org/abs/2102.09999,pending_review
+21,D05,61,D05,2604.05036,qa_01m0qvmfc1wej11tzfjd7zc41q,,Efficient simulation of noisy IQP circuits with amplitude-damping noise,https://arxiv.org/abs/2604.05036,pending_review
+21,D05,62,D05,2411.13739,qa_01m0qvh6dzntfqjkzfvxs37psz,,Conditional t-independent spectral gap for random quantum circuits and implications for t-design depths,https://arxiv.org/abs/2411.13739,pending_review
+21,D05,63,D05,2004.07243,qa_01m0qv9bn2b9pejxba4rcpayar,10.1038/s41567-020-01112-z,Measurement-induced topological entanglement transitions in symmetric random quantum circuits,https://arxiv.org/abs/2004.07243,pending_review
+21,D05,64,D05,2602.22692,qa_01m0qvm1pvgj487cp1dxcvv1fj,,Ideal random quantum circuits pass the LXEB test,https://arxiv.org/abs/2602.22692,pending_review
+22,D05,65,D05,2312.04222,qa_01m0qvfheawgs6hbt5zhv600gb,10.1063/5.0219266,Counting collisions in random circuit sampling for benchmarking quantum computers,https://arxiv.org/abs/2312.04222,pending_review
+22,D05,66,D05,2304.01256,qa_01m0qve8b0xh1wgpvs842wcqmz,10.1103/physrevresearch.5.l042043,Dynamical phase transitions of information flow in random quantum circuits,https://arxiv.org/abs/2304.01256,pending_review
+22,D05,67,D05,2504.04769,qa_01m0qvj1httq2amc9mxnm1z20c,10.1103/rzgm-cywf,Scalable projected entangled-pair state representation of random quantum circuit states,https://arxiv.org/abs/2504.04769,pending_review
+22,D05,68,D05,2112.15083,qa_01m0qvbype7z7y403m9k04s9gw,,Classical Sampling of Random Quantum Circuits with Bounded Fidelity,https://arxiv.org/abs/2112.15083,pending_review
+22,D05,69,D05,2304.06687,qa_01m0qve8vp9fjh82v94k5vq4ga,,Relation between quantum advantage in supervised learning and quantum computational advantage,https://arxiv.org/abs/2304.06687,pending_review
+22,D05,70,D05,2509.04401,qa_01m0qvk33sk04pdya5017wx96w,,Monte Carlo simulation of random circuit sampling in quantum computing,https://arxiv.org/abs/2509.04401,pending_review
+22,D05,71,D05,2012.01625,qa_01m0qvac7018pdz2qtrxy8w6kj,10.1126/science.abe8770,Quantum computational advantage using photons,https://arxiv.org/abs/2012.01625,pending_review
+22,D05,72,D05,2404.02968,qa_01m0qvg0es231nw90jd7tx05mw,10.1103/physrevb.110.064301,Critical Properties of Weak Measurement Induced Phase Transitions in Random Quantum Circuits,https://arxiv.org/abs/2404.02968,pending_review
+23,D05,73,D05,2602.17258,qa_01m0qvm0tswzmf8z4kebdsspxt,,Les Houches lectures on random quantum circuits and monitored quantum dynamics,https://arxiv.org/abs/2602.17258,pending_review
+23,D05,74,D05,2406.02501,qa_01m0qvgd7pqx7q6xvdn5ew0bfs,10.1103/physrevx.15.021052,The computational power of random quantum circuits in arbitrary geometries,https://arxiv.org/abs/2406.02501,pending_review
+23,D05,75,D05,2510.09919,qa_01m0qvk63wypz5qbw9bp74ycsh,,How much can we learn from quantum random circuit sampling?,https://arxiv.org/abs/2510.09919,pending_review
+23,D05,76,D05,2310.19355,qa_01m0qvf40961t4qptme6xn6snf,,Local random quantum circuits form approximate designs on arbitrary architectures,https://arxiv.org/abs/2310.19355,pending_review
+23,D05,77,D05,2304.12240,qa_01m0qve7k2n75ydvwb1kaxj8s5,10.1103/physrevlett.131.150601,Gaussian Boson Sampling with Pseudo-Photon-Number Resolving Detectors and Quantum Computational Advantage,https://arxiv.org/abs/2304.12240,pending_review
+23,D05,78,D05,2502.15995,qa_01m0qvhq0gx746pfvwyg0edxa2,,Absence of censoring inequalities in random quantum circuits,https://arxiv.org/abs/2502.15995,pending_review
+23,D05,79,D05,2410.07024,qa_01m0qvgzvq829tx0xpamhcskh7,10.1103/1csn-x1cx,On the role of coherence for quantum computational advantage,https://arxiv.org/abs/2410.07024,pending_review
+23,D05,80,D05,2203.07791,qa_01m0qvcar8mvpwn2k73b3c4hea,10.1088/0256-307x/39/5/050302,Noisy induced entanglement transition in one-dimensional random quantum circuits,https://arxiv.org/abs/2203.07791,pending_review
+24,D05,81,D05,2302.04278,qa_01m0qvdzec6pbr1fecgybmsdrm,10.1103/qsmz-9kkh,Error Mitigation Thresholds in Noisy Random Quantum Circuits,https://arxiv.org/abs/2302.04278,pending_review
+24,D05,82,D05,2510.23726,qa_01m0qvk8bqy262xqyexgxe9try,,Apparent Universal Behavior in Second Moments of Random Quantum Circuits,https://arxiv.org/abs/2510.23726,pending_review
+24,D05,83,D05,2508.09092,qa_01m0qvjtdnfy9s0rnbhh42cc7j,,Robust quantum computational advantage with programmable 3050-photon Gaussian boson sampling,https://arxiv.org/abs/2508.09092,pending_review
+24,D05,84,D05,2204.08898,qa_01m0qvcgesrts2jx2n8q2dc8hj,,Complexity phase transitions in instantaneous quantum polynomial-time circuits,https://arxiv.org/abs/2204.08898,pending_review
+24,D05,85,D05,2102.12474,qa_01m0qvake9q7aqazvedpm5zxap,10.1126/sciadv.abi7894,Quantum Computational Advantage via High-Dimensional Gaussian Boson Sampling,https://arxiv.org/abs/2102.12474,pending_review
+24,D05,86,D05,2007.13563,qa_01m0qv9qnng5jk22dkgstncsvs,10.1103/physreva.102.042416,Forbidden subspaces for level-1 QAOA and IQP circuits,https://arxiv.org/abs/2007.13563,pending_review
+24,D05,87,D05,2210.05526,qa_01m0qvdbxhpqhsad2mgcjbpq26,10.1103/physrevresearch.6.013071,Exploring the neighborhood of 1-layer QAOA with Instantaneous Quantum Polynomial circuits,https://arxiv.org/abs/2210.05526,pending_review
+24,D05,88,D05,2205.13999,qa_01m0qvckqn1c5fqkgm0r4hefjy,10.1103/physreva.106.052430,Entanglement entropy scaling of noisy random quantum circuits in two dimensions,https://arxiv.org/abs/2205.13999,pending_review
+25,D05,89,D05,2007.10885,qa_01m0qv9pwygnnkrdcqhxwnsyv9,,"Epsilon-nets, unitary designs and random quantum circuits",https://arxiv.org/abs/2007.10885,pending_review
+25,D05,90,D05,2407.03929,qa_01m0qvgjctkkz97r22f68mcg6p,10.1038/s41467-025-57704-x,Magic spreading in random quantum circuits,https://arxiv.org/abs/2407.03929,pending_review
+25,D05,91,D05,2005.02421,qa_01m0qv9epsfyc6q1ms7j0442sw,,Spoofing Linear Cross-Entropy Benchmarking in Shallow Quantum Circuits,https://arxiv.org/abs/2005.02421,pending_review
+25,D05,92,D05,2009.07359,qa_01m0qv9yr0mp2kw42smzetrj5s,,What Have Google's Random Quantum Circuit Simulation Experiments Demonstrated about Quantum Supremacy?,https://arxiv.org/abs/2009.07359,pending_review
+25,D05,93,D05,2403.00938,qa_01m0qvfx7n28nct0m4j8pnphgn,10.1103/physrevlett.134.120401,Experimental demonstration of scalable cross-entropy benchmarking to detect measurement-induced phase transitions on a superconducting quantum processor,https://arxiv.org/abs/2403.00938,pending_review
+25,D05,94,D05,2312.10156,qa_01m0qvff7pwx0y8x9q9t5j6ww2,10.1103/prxquantum.6.020314,Secret extraction attacks against obfuscated IQP circuits,https://arxiv.org/abs/2312.10156,pending_review
+25,D05,95,D05,2402.03211,qa_01m0qvfs624e8mfh1rey53y3cf,,Fast classical simulation of Harvard/QuEra IQP circuits,https://arxiv.org/abs/2402.03211,pending_review
+25,D05,96,D05,2510.07512,qa_01m0qvka4brd9k2a4s6yphkpee,,Error correction phase transition in noisy random quantum circuits,https://arxiv.org/abs/2510.07512,pending_review
+26,D05,97,D05,2007.16160,qa_01m0qv9q3sdp3qthz5d1f764yv,10.1103/physrevlett.126.090505,Quantum computational advantage with string order parameters of 1D symmetry-protected topological order,https://arxiv.org/abs/2007.16160,pending_review
+26,D05,98,D05,2206.08293,qa_01m0qvcrvdhmwyts7nfkne2ks4,10.1103/physreva.108.052613,Linear Cross Entropy Benchmarking with Clifford Circuits,https://arxiv.org/abs/2206.08293,pending_review
+26,D05,99,D05,2304.10481,qa_01m0qve8zabnkxgs8hwgp384xg,10.1038/s41567-024-02637-3,Phase transition in magic with random quantum circuits,https://arxiv.org/abs/2304.10481,pending_review
+26,D05,100,D05,2111.14846,qa_01m0qvbsqttw20g7cf92jkfg6t,10.22331/q-2026-02-10-2002,On Certified Randomness from Fourier Sampling or Random Circuit Sampling,https://arxiv.org/abs/2111.14846,pending_review
+26,D05,101,D05,2110.14502,qa_01m0qvbpkfqk5wdetgx7wqfadx,10.1145/3458817.3487399,"Closing the ""Quantum Supremacy"" Gap: Achieving Real-Time Simulation of a Random Quantum Circuit Using a New Sunway Supercomputer",https://arxiv.org/abs/2110.14502,pending_review
+26,D05,102,D05,2602.10049,qa_01m0qvm2kak8sknxn0htevet2w,,Random Quantum Circuits as Seeds for Continuous Generative Models,https://arxiv.org/abs/2602.10049,pending_review
+26,D05,103,D05,2403.15339,qa_01m0qvfwp1qegyfpbydw05fx2b,,Linear cross-entropy certification of quantum computational advantage in Gaussian Boson Sampling,https://arxiv.org/abs/2403.15339,pending_review
+27,D06,1,D06,2306.03709,qa_01m0qveg6n3ac3rb7jm1p0kf35,10.1038/s41567-024-02535-8,Classical algorithm for simulating experimental Gaussian boson sampling,https://arxiv.org/abs/2306.03709,pending_review
+27,D06,2,D06,1608.03731,qa_01m0qv58dr8gtyc0wq6fp1ja2k,10.1038/s41598-017-07770-z,Vibronic Boson Sampling: Generalized Gaussian Boson Sampling for Molecular Vibronic Spectra at Finite Temperature,https://arxiv.org/abs/1608.03731,pending_review
+27,D06,3,D06,2302.00536,qa_01m0qvdyzcyycnxr1trzjtvrj7,10.1103/prxquantum.5.020341,Quantum-inspired classical algorithm for graph problems by Gaussian boson sampling,https://arxiv.org/abs/2302.00536,pending_review
+27,D06,4,D06,1801.07488,qa_01m0qv6jjvj3pc1t41kf2hh01h,10.1103/physreva.100.032326,A detailed study of Gaussian Boson Sampling,https://arxiv.org/abs/1801.07488,pending_review
+27,D06,5,D06,2306.12120,qa_01m0qvejc5khcn9e09w3dbwz6r,10.1117/1.apn.4.1.016011,Validation of a noisy Gaussian boson sampler via graph theory,https://arxiv.org/abs/2306.12120,pending_review
+27,D06,6,D06,2312.08433,qa_01m0qvfg5efz84gh1d56xf44h2,10.1103/physrevlett.134.140601,Transition of Anticoncentration in Gaussian Boson Sampling,https://arxiv.org/abs/2312.08433,pending_review
+27,D06,7,D06,1908.10070,qa_01m0qv8cskskwp8j6rhg3xjezj,,Speedup in Classical Simulation of Gaussian Boson Sampling,https://arxiv.org/abs/1908.10070,pending_review
+27,D06,8,D06,2410.18740,qa_01m0qvgzhv55tt46db6bnhvz88,10.1103/z463-7gqy,Variational Tensor Network Simulation of Gaussian Boson Sampling and Beyond,https://arxiv.org/abs/2410.18740,pending_review
+28,D06,9,D06,1911.10112,qa_01m0qv8qg913jw6bjy3wdp85a8,10.1103/physreva.101.063840,Simulability of Imperfect Gaussian and Superposition Boson Sampling,https://arxiv.org/abs/1911.10112,pending_review
+28,D06,10,D06,2101.11234,qa_01m0qvafgn0a1fqak5vtb8vbhb,10.1103/physreva.104.022407,Classical simulation of lossy boson sampling using matrix product operators,https://arxiv.org/abs/2101.11234,pending_review
+28,D06,11,D06,1601.02627,qa_01m0qv4mx7jph4fhct89t3mnk4,,Certification of Boson Sampling Devices with Coarse-Grained Measurements,https://arxiv.org/abs/1601.02627,pending_review
+28,D06,12,D06,2110.06964,qa_01m0qvbpe3p8dpz2ba9gssj7mx,10.22331/q-2022-11-28-863,The Complexity of Bipartite Gaussian Boson Sampling,https://arxiv.org/abs/2110.06964,pending_review
+28,D06,13,D06,1810.04823,qa_01m0qv7axvzmc3chav1htvg812,10.1103/physrevlett.121.250505,12-photon entanglement and scalable scattershot boson sampling with optimal entangled-photon pairs from parametric down-conversion,https://arxiv.org/abs/1810.04823,pending_review
+28,D06,14,D06,2009.03327,qa_01m0qv9xr65z5ryn59r7dejpwf,10.1063/5.0066103,Timestamp Boson Sampling,https://arxiv.org/abs/2009.03327,pending_review
+28,D06,15,D06,2306.10671,qa_01m0qvej2ykzmty387nrcdgr74,10.1103/physreva.109.052613,Exploring Shallow-Depth Boson Sampling: Towards Scalable Quantum Supremacy,https://arxiv.org/abs/2306.10671,pending_review
+28,D06,16,D06,1705.05299,qa_01m0qv5xkhfehqzy5g33p97eg8,10.1103/physreva.96.032326,Boson sampling with Gaussian measurements,https://arxiv.org/abs/1705.05299,pending_review
+29,D06,17,D06,2505.07312,qa_01m0qvj5cm648v4ezc8ayzd9qa,,Beyond Boson Sampling: Higher Spin Sampling as a Practical Path to Quantum Supremacy,https://arxiv.org/abs/2505.07312,pending_review
+29,D06,18,D06,1307.8238,qa_01m0qv2nex3whrcgcgsrxjhf73,10.1103/physreva.88.063822,Spontaneous parametric down-conversion photon sources are scalable in the asymptotic limit for boson-sampling,https://arxiv.org/abs/1307.8238,pending_review
+29,D06,19,D06,2202.07711,qa_01m0qvc5e08t36jq010e9yfcwd,10.1088/2058-9565/ac969b,Certification of Gaussian Boson Sampling via graph theory,https://arxiv.org/abs/2202.07711,pending_review
+29,D06,20,D06,2005.04214,qa_01m0qv9ettcjve071bb62efvrv,,Faster classical Boson Sampling,https://arxiv.org/abs/2005.04214,pending_review
+29,D06,21,D06,1906.11972,qa_01m0qv84z2y1gr4nea3hgsnv5y,10.1103/physreve.101.022134,Point Processes with Gaussian Boson Sampling,https://arxiv.org/abs/1906.11972,pending_review
+29,D06,22,D06,2405.01786,qa_01m0qvg5fedvsev9p6xrqc93hq,10.22331/q-2026-03-13-2026,On computational complexity and average-case hardness of shallow-depth boson sampling,https://arxiv.org/abs/2405.01786,pending_review
+29,D06,23,D06,1910.04022,qa_01m0qv8n3tzbpk1m8cz7rzdj1y,,A duality at the heart of Gaussian boson sampling,https://arxiv.org/abs/1910.04022,pending_review
+29,D06,24,D06,2510.13332,qa_01m0qvk9y2stfadqs47xv15ww6,,Hybrid Boson Sampling-Neural Network Architecture for Enhanced Classification,https://arxiv.org/abs/2510.13332,pending_review
+30,D06,25,D06,2301.12814,qa_01m0qvdv84hg8mw3krj04z8n2z,10.1103/physreva.108.052604,Simulating lossy Gaussian boson sampling with matrix product operators,https://arxiv.org/abs/2301.12814,pending_review
+30,D06,26,D06,1406.6767,qa_01m0qv3csh13zag8wafjbeg8xj,10.1142/9789814678704_0008,An introduction to boson-sampling,https://arxiv.org/abs/1406.6767,pending_review
+30,D06,27,D06,2509.02058,qa_01m0qvk1zjsvkaee4t3q45qtrq,10.1103/8hy1-m5gg,Unified boson sampling,https://arxiv.org/abs/2509.02058,pending_review
+30,D06,28,D06,1510.08064,qa_01m0qv4fn1an2en7mq58hb6qx1,10.1103/physrevlett.117.140505,Microwave Boson Sampling,https://arxiv.org/abs/1510.08064,pending_review
+30,D06,29,D06,2205.02586,qa_01m0qvcndq3dj99mfarkrpwnd8,,Post-selection in noisy Gaussian boson sampling: part is better than whole,https://arxiv.org/abs/2205.02586,pending_review
+30,D06,30,D06,2402.03524,qa_01m0qvfqvrh0fkh50kecx5mnpx,,Gaussian Boson Sampling to Accelerate NP-Complete Vertex-Minor Graph Classification,https://arxiv.org/abs/2402.03524,pending_review
+30,D06,31,D06,1902.00462,qa_01m0qv7n5ag64jxb4qem2yqm89,10.1126/sciadv.aax1950,Molecular Docking with Gaussian Boson Sampling,https://arxiv.org/abs/1902.00462,pending_review
+30,D06,32,D06,2604.14323,qa_01m0qvmfevcpjxwedqr4zees8q,,Boson sampling beyond the dilute regime: second moments and anti-concentration,https://arxiv.org/abs/2604.14323,pending_review
+31,D06,33,D06,1612.01199,qa_01m0qv5j7nqynbvkx8ngv4bpr8,10.1103/physrevlett.119.170501,Gaussian Boson Sampling,https://arxiv.org/abs/1612.01199,pending_review
+31,D06,34,D06,2510.00056,qa_01m0qvk8498kgp0gzshgcv25df,,Evaluating noises of fast-simulated boson sampling with statistical benchmark methods,https://arxiv.org/abs/2510.00056,pending_review
+31,D06,35,D06,2110.13788,qa_01m0qvbpc1z2pzsb1djg84092p,10.1038/s41534-023-00676-x,Non-linear Boson Sampling,https://arxiv.org/abs/2110.13788,pending_review
+31,D06,36,D06,1412.8427,qa_01m0qv3t1mkfbrcbh4xd9t3r7h,10.1038/nphoton.2015.153,Boson Sampling for Molecular Vibronic Spectra,https://arxiv.org/abs/1412.8427,pending_review
+31,D06,37,D06,2001.03596,qa_01m0qv90fsh3wy007wx3mcjbmh,10.1103/physreva.101.063821,Optimizing spontaneous parametric down-conversion sources for boson sampling,https://arxiv.org/abs/2001.03596,pending_review
+31,D06,38,D06,1705.00686,qa_01m0qv5y2s6samp9ehhcvh33fd,10.1038/nphys4270,No imminent quantum supremacy by boson sampling,https://arxiv.org/abs/1705.00686,pending_review
+31,D06,39,D06,2508.00983,qa_01m0qvjvjkjnrry1a159zs0zhv,,Proof of Hiding Conjecture in Gaussian Boson Sampling,https://arxiv.org/abs/2508.00983,pending_review
+31,D06,40,D06,2206.02292,qa_01m0qvctdf8m7jv0qntmmkcnm3,,An Unbiased Quantum Random Number Generator Based on Boson Sampling,https://arxiv.org/abs/2206.02292,pending_review
+32,D06,41,D06,1603.04127,qa_01m0qv4t19e99fbxsepd963p9w,10.1103/physrevlett.118.190501,Scalable boson sampling with a single-photon device,https://arxiv.org/abs/1603.04127,pending_review
+32,D06,42,D06,2305.11215,qa_01m0qveehd8whraga049brpqrv,,Simulating Gaussian Boson Sampling with Tensor Networks in the Heisenberg picture,https://arxiv.org/abs/2305.11215,pending_review
+32,D06,43,D06,1812.08978,qa_01m0qv7hq24tfs2anrmq0ytdd6,,Boson Sampling with Gaussian input states: toward efficient scaling and certification,https://arxiv.org/abs/1812.08978,pending_review
+32,D06,44,D06,2403.13878,qa_01m0qvfxvc80reammfjtv96knf,10.1103/physreva.111.042412,The Second Moment of Hafnians in Gaussian Boson Sampling,https://arxiv.org/abs/2403.13878,pending_review
+32,D06,45,D06,1910.11320,qa_01m0qv8nhth2bw4q8fvh9gay60,,Experimental Collision-Free Dominant Boson Sampling,https://arxiv.org/abs/1910.11320,pending_review
+32,D06,46,D06,2510.06300,qa_01m0qvk7cg27rtv2x2m8ec0v1f,,Extended validations on photon number resolving detector based Gaussian boson sampling with low noises,https://arxiv.org/abs/2510.06300,pending_review
+32,D06,47,D06,1306.3995,qa_01m0qv2kfayrh47s48jswts94n,,Boson-Sampling in the light of sample complexity,https://arxiv.org/abs/1306.3995,pending_review
+32,D06,48,D06,2310.18113,qa_01m0qvf5yyx2px61614k1hw4tk,,Gaussian boson sampling validation via detector binning,https://arxiv.org/abs/2310.18113,pending_review
+33,D06,49,D06,2502.05093,qa_01m0qvhmddfpxfpzym14yrhkm3,,Experimental validation of boson sampling using detector binning,https://arxiv.org/abs/2502.05093,pending_review
+33,D06,50,D06,1505.03708,qa_01m0qv44cg6khtqtzr1a39z6w7,10.1126/sciadv.1400255,Experimental Scattershot Boson Sampling,https://arxiv.org/abs/1505.03708,pending_review
+33,D06,51,D06,2601.08068,qa_01m0qvkx88w8jsmrrcraqd4d1h,,Quantum Energetic Advantage before Computational Advantage in Boson Sampling,https://arxiv.org/abs/2601.08068,pending_review
+33,D06,52,D06,1907.00022,qa_01m0qv8a8ba1vjg3h4xrbb5pce,10.1088/2058-9565/ab5555,Classically simulating near-term partially-distinguishable and lossy boson sampling,https://arxiv.org/abs/1907.00022,pending_review
+33,D06,53,D06,2305.00853,qa_01m0qvebvmqrjqkx3csanmkdhe,10.1103/physreva.109.023708,Gaussian boson sampling with click-counting detectors,https://arxiv.org/abs/2305.00853,pending_review
+33,D06,54,D06,2301.11532,qa_01m0qvdssdskttrrqxpk5dh8z9,,On classical simulation algorithms for noisy Boson Sampling,https://arxiv.org/abs/2301.11532,pending_review
+33,D06,55,D06,1610.02279,qa_01m0qv5e12akhw3r2n7cd1s8rj,10.1088/1367-2630/18/11/113008,Towards Quantum Supremacy with Lossy Scattershot Boson Sampling,https://arxiv.org/abs/1610.02279,pending_review
+33,D06,56,D06,2403.17183,qa_01m0qvfwg36r2qrrk6f15ngp0e,,Boson Sampling from Non-Gaussian States,https://arxiv.org/abs/2403.17183,pending_review
+34,D06,57,D06,1801.08282,qa_01m0qv6jfbpb9cmcf2acssc3rw,10.1103/physrevlett.120.230502,Toward Scalable Boson Sampling with Photon Loss,https://arxiv.org/abs/1801.08282,pending_review
+34,D06,58,D06,2412.18664,qa_01m0qvhbzjhp2j62qrhg65a96g,10.1103/l4zf-ls9v,Laplace expansions and tree decompositions: A faster polytime algorithm for shallow nearest-neighbour Boson Sampling,https://arxiv.org/abs/2412.18664,pending_review
+34,D06,59,D06,2602.05566,qa_01m0qvm0tezccrvhzcb4ddqh84,,Simulation of boson sampling with optical feedback,https://arxiv.org/abs/2602.05566,pending_review
+34,D06,60,D06,1807.11294,qa_01m0qv72y5b31h06yy5ennagtw,10.1103/physreva.99.023836,Benchmarking of Gaussian boson sampling using two-point correlators,https://arxiv.org/abs/1807.11294,pending_review
+34,D06,61,D06,2510.24137,qa_01m0qvk75873x2vnf846r1e457,,Matrix product state approach to lossy boson sampling and noisy IQP sampling,https://arxiv.org/abs/2510.24137,pending_review
+34,D06,62,D06,1610.07777,qa_01m0qv5d0zj7h7z8v2csn9ys5d,,Dynamical Casimir Effect for Gaussian Boson Sampling,https://arxiv.org/abs/1610.07777,pending_review
+34,D06,63,D06,2604.12330,qa_01m0qvmgsg4rva9at6v8r7wakh,,Gaussian boson sampling: Benchmarking quantum advantage,https://arxiv.org/abs/2604.12330,pending_review
+34,D06,64,D06,2512.19596,qa_01m0qvkn4brgw9zcgqn33zt9gf,10.1103/pddb-5z5q,Input phase noise in Gaussian Boson sampling,https://arxiv.org/abs/2512.19596,pending_review
+35,D06,65,D06,1402.0531,qa_01m0qv353e2gkp832h0r9am1x4,10.1103/physreva.91.022334,Boson sampling with displaced single-photon Fock states versus single-photon-added coherent states---The quantum-classical divide and computational-complexity transitions in linear optics,https://arxiv.org/abs/1402.0531,pending_review
+35,D06,66,D06,2410.13938,qa_01m0qvh2frm36hv4x991h5cwpp,10.1103/physreva.111.032622,Photonic Simulation of Localization Phenomena Using Boson Sampling,https://arxiv.org/abs/2410.13938,pending_review
+35,D06,67,D06,1311.1622,qa_01m0qv2y4heqxb437d5f2yfhs8,10.1038/nphoton.2014.135,Efficient experimental validation of photonic boson sampling against the uniform distribution,https://arxiv.org/abs/1311.1622,pending_review
+35,D06,68,D06,2502.20305,qa_01m0qvhmpztxzdamj6x6kg8s40,10.1038/s41467-025-55877-z,Quantum machine learning with Adaptive Boson Sampling via post-selection,https://arxiv.org/abs/2502.20305,pending_review
+35,D06,69,D06,2106.01445,qa_01m0qvb4j1partbvq4cva4kbza,,Cracking the Quantum Advantage threshold for Gaussian Boson Sampling,https://arxiv.org/abs/2106.01445,pending_review
+35,D06,70,D06,1905.00170,qa_01m0qv81btzy4rwa6kgx39tthx,10.1016/j.scib.2019.04.007,Experimental Gaussian Boson Sampling,https://arxiv.org/abs/1905.00170,pending_review
+35,D06,71,D06,2411.04566,qa_01m0qvh7fnzf6tvpq4kctsn8x6,,Exponential improvements to the average-case hardness of BosonSampling,https://arxiv.org/abs/2411.04566,pending_review
+35,D06,72,D06,1310.4860,qa_01m0qv2vy17ytnadb9kmht7928,10.1103/physrevlett.112.050504,Scalable Implementation of Boson Sampling with Trapped Ions,https://arxiv.org/abs/1310.4860,pending_review
+36,D06,73,D06,2507.17567,qa_01m0qvjjjf5g2tndaj92vdanka,,"Gauging practical computational advantage using a classical, threshold-based Gaussian boson sampler",https://arxiv.org/abs/2507.17567,pending_review
+36,D06,74,D06,1807.01639,qa_01m0qv72he4evemzkhfktbt80j,10.1103/physreva.98.062322,Gaussian Boson Sampling using threshold detectors,https://arxiv.org/abs/1807.01639,pending_review
+36,D06,75,D06,2511.16558,qa_01m0qvkef1677r40fvhtd7ga5r,,Simulating Gaussian boson sampling on graphs in polynomial time,https://arxiv.org/abs/2511.16558,pending_review
+36,D06,76,D06,1904.06229,qa_01m0qv7xda6dn60tvtg6hdw8sx,10.1016/j.jcp.2022.110990,"Efficient computation of permanents, with applications to boson sampling and random matrices",https://arxiv.org/abs/1904.06229,pending_review
+36,D06,77,D06,2411.14076,qa_01m0qvh67fccsn9fygdwk7e77q,10.1103/s467-pqyf,Sample space filling analysis for boson sampling validation,https://arxiv.org/abs/2411.14076,pending_review
+36,D06,78,D06,2603.20401,qa_01m0qvmawqxt7nhnem2hrfwf52,,Optimizing photon-number distributions of Gaussian states in the presence of loss: Towards minimizing the impact of loss in Gaussian boson sampling,https://arxiv.org/abs/2603.20401,pending_review
+36,D06,79,D06,1312.3080,qa_01m0qv30vkq6cmdhjsgvr1wkhc,10.1103/physrevlett.113.020502,Stringent and efficient assessment of Boson-Sampling devices,https://arxiv.org/abs/1312.3080,pending_review
+36,D06,80,D06,2511.07853,qa_01m0qvkfkngw6wt1cq73m88g3c,,Sufficient conditions for hardness of lossy Gaussian boson sampling,https://arxiv.org/abs/2511.07853,pending_review
+37,D06,81,D06,1904.05494,qa_01m0qv7x4skbesaysg29sgvhw5,10.1038/s41598-020-71892-0,Classical simulation of boson sampling with sparse output,https://arxiv.org/abs/1904.05494,pending_review
+37,D06,82,D06,2511.14923,qa_01m0qvkfpb3az99055rhgzenzp,,A fast and frugal Gaussian Boson Sampling emulator,https://arxiv.org/abs/2511.14923,pending_review
+37,D06,83,D06,2308.13291,qa_01m0qvetpke49abm53h5rn67z9,10.1103/physreva.109.013707,Gaussian boson sampling at finite temperature,https://arxiv.org/abs/2308.13291,pending_review
+37,D06,84,D06,1803.10730,qa_01m0qv6qhxtpejm0v35ak4yj0d,10.1103/physrevlett.121.030503,Using Gaussian Boson Sampling to Find Dense Subgraphs,https://arxiv.org/abs/1803.10730,pending_review
+37,D06,85,D06,2210.14877,qa_01m0qvdd7jcnscna4z40gsygsb,10.1038/s43588-023-00526-y,A universal programmable Gaussian Boson Sampler for drug discovery,https://arxiv.org/abs/2210.14877,pending_review
+37,D06,86,D06,1712.06729,qa_01m0qv6g5ggsj2yttjrhg1sb39,10.1103/physreva.98.032310,Gaussian Boson Sampling for perfect matchings of arbitrary graphs,https://arxiv.org/abs/1712.06729,pending_review
+37,D06,87,D06,2411.11228,qa_01m0qvh77sdmpzrgtk28mme9k7,,Validation tests of Gaussian boson samplers with photon-number resolving detectors,https://arxiv.org/abs/2411.11228,pending_review
+37,D06,88,D06,2203.10784,qa_01m0qvcb3debqj8kbh33cqvs4h,10.1021/acs.jpclett.2c01475,Hybrid Quantum-Classical Boson Sampling Algorithm for Molecular Vibrationally Resolved Electronic Spectroscopy with Duschinsky Rotation and Anharmonicity,https://arxiv.org/abs/2203.10784,pending_review
+38,D06,89,D06,1309.7460,qa_01m0qv2tycczpbs72sgx8d7nwa,,BosonSampling Is Far From Uniform,https://arxiv.org/abs/1309.7460,pending_review
+38,D06,90,D06,2503.12749,qa_01m0qvhtgf58sbem4enh8wt57p,10.1103/htk1-rn8v,Matrix phase-space representations for gaussian boson sampling,https://arxiv.org/abs/2503.12749,pending_review
+38,D06,91,D06,1605.05796,qa_01m0qv4z3spq5n5xzs9vr57scx,10.1103/physreva.94.042339,The scaling of boson sampling experiments,https://arxiv.org/abs/1605.05796,pending_review
+38,D06,92,D06,2006.03580,qa_01m0qv9m09wfgyjrnvv1yk9869,10.1103/physreva.104.032204,Boson sampling with random numbers of photons,https://arxiv.org/abs/2006.03580,pending_review
+38,D06,93,D06,2512.00753,qa_01m0qvkmywnzf8by1hh9w6zz69,10.1103/dcfq-1byk,Boosting Gaussian Boson Sampling using Optical Parametric Amplification Networks,https://arxiv.org/abs/2512.00753,pending_review
+38,D06,94,D06,1403.4459,qa_01m0qv37569rm8we711pnwgex7,,Conditions for an experimental Boson-sampling computer to disprove the Extended Church-Turing thesis,https://arxiv.org/abs/1403.4459,pending_review
+38,D06,95,D06,2010.15595,qa_01m0qva1sheeyrhmc32xf0ktfs,,Quadratic speedup for simulating Gaussian boson sampling,https://arxiv.org/abs/2010.15595,pending_review
+38,D06,96,D06,1907.08077,qa_01m0qv88p37h5p21t6bt2mcgxe,10.1088/1367-2630/ab73c4,Sample caching Markov chain Monte Carlo approach to boson sampling simulation,https://arxiv.org/abs/1907.08077,pending_review
+39,D06,97,D06,2404.15603,qa_01m0qvg1cw81ea3v87n636h07q,,Extension of a Pattern Recognition Validation Approach for Noisy Boson Sampling,https://arxiv.org/abs/2404.15603,pending_review
+39,D06,98,D06,2308.00908,qa_01m0qvert9684r70015nasg2a1,,Simulating Gaussian boson sampling quantum computers,https://arxiv.org/abs/2308.00908,pending_review
+39,D06,99,D06,1612.06956,qa_01m0qv5jehcnsmm67nx8qah8yw,,Multi-photon boson-sampling machines beating early classical computers,https://arxiv.org/abs/1612.06956,pending_review
+39,D06,100,D06,2109.11525,qa_01m0qvbjg06k7dq7y1vqdkfgp4,,Efficient approximation of experimental Gaussian boson sampling,https://arxiv.org/abs/2109.11525,pending_review
+39,D06,101,D06,1603.00054,qa_01m0qv4sz8mxm9vrgd1q1wbntp,10.1103/physrevlett.118.130503,BosonSampling with single-photon Fock states from a bright solid-state source,https://arxiv.org/abs/1603.00054,pending_review
+39,D06,102,D06,2507.03823,qa_01m0qvjn5yvjwmt07txnb0xrab,,A Study of Gate-Based and Boson Sampling Quantum Random Number Generation on IBM and Xanadu Quantum Devices,https://arxiv.org/abs/2507.03823,pending_review
+39,D06,103,D06,2403.18890,qa_01m0qvfwwp6kwrgkq7qz5jzk85,10.1103/physrevresearch.7.023125,Average R\'enyi Entanglement Entropy in Gaussian Boson Sampling,https://arxiv.org/abs/2403.18890,pending_review
